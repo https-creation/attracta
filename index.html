@@ -112,10 +112,10 @@ html.intro-playing h1{position:relative;z-index:3;visibility:visible;color:#fff;
 
 /* Animated orange mesh, independent of the opening wipe. */
 .mesh-background{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0;background:#fff;opacity:1;transition:opacity .6s ease}
-.mesh-background span{position:absolute;width:88vmax;height:88vmax;border-radius:50%;background:radial-gradient(ellipse at center,rgba(255,132,35,.52),rgba(255,170,76,.27) 36%,transparent 70%);will-change:transform;animation:mesh-drift 8s ease-in-out infinite alternate}
+.mesh-background span{position:absolute;width:88vmax;height:88vmax;border-radius:50%;background:radial-gradient(ellipse at center,rgba(255,132,35,0.364),rgba(255,170,76,0.189) 36%,transparent 70%);will-change:transform;animation:mesh-drift 8s ease-in-out infinite alternate}
 .mesh-background span:nth-child(1){top:-28%;left:-18%}
-.mesh-background span:nth-child(2){bottom:-32%;right:-15%;background:radial-gradient(ellipse at center,rgba(255,101,24,.45),rgba(255,151,58,.22) 38%,transparent 70%);animation-name:mesh-drift-two;animation-duration:10.333333s;animation-delay:-4s}
-.mesh-background span:nth-child(3){top:0;left:25%;background:radial-gradient(ellipse at center,rgba(255,188,92,.48),rgba(255,205,137,.24) 38%,transparent 70%);animation-name:mesh-drift-three;animation-duration:12.333333s;animation-delay:-6.666667s}
+.mesh-background span:nth-child(2){bottom:-32%;right:-15%;background:radial-gradient(ellipse at center,rgba(255,101,24,0.315),rgba(255,151,58,0.154) 38%,transparent 70%);animation-name:mesh-drift-two;animation-duration:10.333333s;animation-delay:-4s}
+.mesh-background span:nth-child(3){top:0;left:25%;background:radial-gradient(ellipse at center,rgba(255,188,92,0.336),rgba(255,205,137,0.168) 38%,transparent 70%);animation-name:mesh-drift-three;animation-duration:12.333333s;animation-delay:-6.666667s}
 @keyframes mesh-drift{0%{transform:translate(-22vw,-16vh) scale(.72,.92)}50%{transform:translate(25vw,28vh) scale(1.18,.85)}100%{transform:translate(2vw,42vh) scale(.85,1.12)}}
 @keyframes mesh-drift-two{0%{transform:translate(18vw,12vh) scale(.8,1.05)}50%{transform:translate(-30vw,-28vh) scale(1.15,.82)}100%{transform:translate(-12vw,-42vh) scale(.82,1.15)}}
 @keyframes mesh-drift-three{0%{transform:translate(-30vw,20vh) scale(.75,1.1)}50%{transform:translate(25vw,-24vh) scale(1.12,.75)}100%{transform:translate(-18vw,-12vh) scale(.9,1.15)}}
