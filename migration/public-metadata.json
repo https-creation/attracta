@@ -1,0 +1,555 @@
+{
+  "projects": [
+    {
+      "id": 5917,
+      "date": "2026-09-23T14:52:53",
+      "modified": "2026-09-23T14:59:21",
+      "slug": "toufa-shop",
+      "link": "https://attracta.co.jp/projects/toufa-shop/",
+      "title": {
+        "rendered": "Toufa shop"
+      },
+      "featured_media": 5931,
+      "categories": [
+        86
+      ],
+      "portfolio_category": []
+    },
+    {
+      "id": 5575,
+      "date": "2026-07-19T10:28:40",
+      "modified": "2026-07-19T10:31:11",
+      "slug": "%e3%82%af%e3%83%aa%e3%83%8b%e3%83%83%e3%82%af%e8%a8%ad%e8%a8%88%ef%bc%88%e6%94%b9%e4%bf%ae%ef%bc%89",
+      "link": "https://attracta.co.jp/projects/%e3%82%af%e3%83%aa%e3%83%8b%e3%83%83%e3%82%af%e8%a8%ad%e8%a8%88%ef%bc%88%e6%94%b9%e4%bf%ae%ef%bc%89/",
+      "title": {
+        "rendered": "クリニック設計（改修）"
+      },
+      "featured_media": 2375,
+      "categories": [
+        86
+      ],
+      "portfolio_category": []
+    },
+    {
+      "id": 5573,
+      "date": "2026-07-19T10:25:47",
+      "modified": "2026-07-19T10:31:06",
+      "slug": "i%e7%a4%bebcp%e7%ad%96%e5%ae%9a%e5%8f%8a%e3%81%b3%e3%82%aa%e3%83%95%e3%82%a3%e3%82%b9%e3%83%87%e3%82%b6%e3%82%a4%e3%83%b3",
+      "link": "https://attracta.co.jp/projects/i%e7%a4%bebcp%e7%ad%96%e5%ae%9a%e5%8f%8a%e3%81%b3%e3%82%aa%e3%83%95%e3%82%a3%e3%82%b9%e3%83%87%e3%82%b6%e3%82%a4%e3%83%b3/",
+      "title": {
+        "rendered": "I社BCP策定及びオフィスデザイン"
+      },
+      "featured_media": 2375,
+      "categories": [
+        48,
+        86
+      ],
+      "portfolio_category": []
+    },
+    {
+      "id": 4776,
+      "date": "2026-07-01T14:14:58",
+      "modified": "2026-10-02T13:36:16",
+      "slug": "nca",
+      "link": "https://attracta.co.jp/projects/nca/",
+      "title": {
+        "rendered": "日本橋文化交流会"
+      },
+      "featured_media": 4833,
+      "categories": [
+        48
+      ],
+      "portfolio_category": []
+    },
+    {
+      "id": 4188,
+      "date": "2026-06-08T03:00:06",
+      "modified": "2026-07-01T12:54:29",
+      "slug": "mouki-%e6%af%9b%e5%99%a8",
+      "link": "https://attracta.co.jp/projects/mouki-%e6%af%9b%e5%99%a8/",
+      "title": {
+        "rendered": "mouki–毛器　触れて整う刷毛の器"
+      },
+      "featured_media": 4189,
+      "categories": [
+        49
+      ],
+      "portfolio_category": []
+    },
+    {
+      "id": 4176,
+      "date": "2026-06-08T02:44:28",
+      "modified": "2026-07-01T12:54:39",
+      "slug": "sori-%e5%8f%8d_%e6%9d%b1%e4%ba%ac%e6%89%8b%e4%bb%95%e4%ba%8bp",
+      "link": "https://attracta.co.jp/projects/sori-%e5%8f%8d_%e6%9d%b1%e4%ba%ac%e6%89%8b%e4%bb%95%e4%ba%8bp/",
+      "title": {
+        "rendered": "sori &#8211; 反　漆が曲げて、形を決めるトレイ"
+      },
+      "featured_media": 4181,
+      "categories": [
+        49
+      ],
+      "portfolio_category": []
+    },
+    {
+      "id": 3663,
+      "date": "2026-05-27T01:11:01",
+      "modified": "2026-09-04T16:36:08",
+      "slug": "ibasen-sr",
+      "link": "https://attracta.co.jp/projects/ibasen-sr/",
+      "title": {
+        "rendered": "Ibasen SR"
+      },
+      "featured_media": 3667,
+      "categories": [
+        48
+      ],
+      "portfolio_category": []
+    },
+    {
+      "id": 3563,
+      "date": "2026-04-08T18:47:21",
+      "modified": "2026-09-04T16:50:00",
+      "slug": "u-house",
+      "link": "https://attracta.co.jp/projects/u-house/",
+      "title": {
+        "rendered": "u house"
+      },
+      "featured_media": 3571,
+      "categories": [
+        86
+      ],
+      "portfolio_category": []
+    },
+    {
+      "id": 3408,
+      "date": "2026-02-15T04:38:59",
+      "modified": "2026-09-04T16:49:57",
+      "slug": "summer-house-in-karuizawa",
+      "link": "https://attracta.co.jp/projects/summer-house-in-karuizawa/",
+      "title": {
+        "rendered": "i villa / karuizawa［軽井沢の別荘］"
+      },
+      "featured_media": 3779,
+      "categories": [
+        86
+      ],
+      "portfolio_category": []
+    },
+    {
+      "id": 3260,
+      "date": "2026-02-14T23:18:46",
+      "modified": "2026-09-04T16:52:25",
+      "slug": "syncline-guest-house-in-karuizawa",
+      "link": "https://attracta.co.jp/projects/syncline-guest-house-in-karuizawa/",
+      "title": {
+        "rendered": "向斜のゲストハウス/syncline"
+      },
+      "featured_media": 3562,
+      "categories": [
+        86
+      ],
+      "portfolio_category": []
+    },
+    {
+      "id": 3019,
+      "date": "2026-01-29T13:20:57",
+      "modified": "2026-09-04T16:53:16",
+      "slug": "not-a-hotel-competition",
+      "link": "https://attracta.co.jp/projects/not-a-hotel-competition/",
+      "title": {
+        "rendered": "BLESS/not a hotel competition"
+      },
+      "featured_media": 3531,
+      "categories": [
+        86
+      ],
+      "portfolio_category": []
+    },
+    {
+      "id": 2952,
+      "date": "2026-01-05T22:50:16",
+      "modified": "2026-09-04T16:23:31",
+      "slug": "resonareliving-part",
+      "link": "https://attracta.co.jp/projects/resonareliving-part/",
+      "title": {
+        "rendered": "resonare(living part)"
+      },
+      "featured_media": 2951,
+      "categories": [
+        86
+      ],
+      "portfolio_category": []
+    },
+    {
+      "id": 2372,
+      "date": "2025-09-08T17:31:44",
+      "modified": "2026-09-22T10:21:38",
+      "slug": "mw-inc-roboticshouse",
+      "link": "https://attracta.co.jp/projects/mw-inc-roboticshouse/",
+      "title": {
+        "rendered": "MW AI robotics SR"
+      },
+      "featured_media": 5862,
+      "categories": [
+        86
+      ],
+      "portfolio_category": []
+    },
+    {
+      "id": 2346,
+      "date": "2025-09-08T16:42:12",
+      "modified": "2026-07-01T12:58:06",
+      "slug": "2346-2",
+      "link": "https://attracta.co.jp/projects/2346-2/",
+      "title": {
+        "rendered": "resonare(cafe+livehouse)"
+      },
+      "featured_media": 2962,
+      "categories": [
+        86
+      ],
+      "portfolio_category": []
+    },
+    {
+      "id": 1997,
+      "date": "2025-01-07T02:21:00",
+      "modified": "2026-09-04T16:52:28",
+      "slug": "ni-house-tokyo-renovation",
+      "link": "https://attracta.co.jp/projects/ni-house-tokyo-renovation/",
+      "title": {
+        "rendered": "西片の住宅｜リノベーション"
+      },
+      "featured_media": 3560,
+      "categories": [
+        86
+      ],
+      "portfolio_category": []
+    },
+    {
+      "id": 1666,
+      "date": "2024-11-08T19:00:28",
+      "modified": "2026-09-04T16:54:52",
+      "slug": "summer-house-in-koumi",
+      "link": "https://attracta.co.jp/projects/summer-house-in-koumi/",
+      "title": {
+        "rendered": "k villa / 八ヶ岳を望む小海町の別荘"
+      },
+      "featured_media": 2934,
+      "categories": [
+        86
+      ],
+      "portfolio_category": []
+    },
+    {
+      "id": 1457,
+      "date": "2024-09-18T12:48:33",
+      "modified": "2026-07-01T12:59:12",
+      "slug": "ccc",
+      "link": "https://attracta.co.jp/projects/ccc/",
+      "title": {
+        "rendered": "CCC"
+      },
+      "featured_media": 1592,
+      "categories": [
+        86
+      ],
+      "portfolio_category": []
+    },
+    {
+      "id": 574,
+      "date": "2024-07-31T15:08:24",
+      "modified": "2026-07-01T13:16:17",
+      "slug": "office-m",
+      "link": "https://attracta.co.jp/projects/office-m/",
+      "title": {
+        "rendered": "OFFICE M"
+      },
+      "featured_media": 2102,
+      "categories": [
+        86
+      ],
+      "portfolio_category": []
+    },
+    {
+      "id": 502,
+      "date": "2024-07-31T14:47:18",
+      "modified": "2026-07-01T12:59:24",
+      "slug": "city-house-in-calm",
+      "link": "https://attracta.co.jp/projects/city-house-in-calm/",
+      "title": {
+        "rendered": "t house"
+      },
+      "featured_media": 2932,
+      "categories": [
+        86
+      ],
+      "portfolio_category": []
+    }
+  ],
+  "journal": [
+    {
+      "id": 6153,
+      "date": "2026-10-02T13:04:14",
+      "modified": "2026-10-02T13:04:15",
+      "slug": "%e5%a4%a9%e7%84%b6%e7%9f%b3%e3%81%a8%e7%85%a7%e6%98%8e",
+      "link": "https://attracta.co.jp/journal/%e5%a4%a9%e7%84%b6%e7%9f%b3%e3%81%a8%e7%85%a7%e6%98%8e/",
+      "title": {
+        "rendered": "天然石と照明"
+      },
+      "featured_media": 6159,
+      "categories": [],
+      "portfolio_category": []
+    },
+    {
+      "id": 5895,
+      "date": "2026-09-10T01:10:31",
+      "modified": "2026-09-12T02:18:38",
+      "slug": "mw-brand-release",
+      "link": "https://attracta.co.jp/journal/mw-brand-release/",
+      "title": {
+        "rendered": "MW brand launch event"
+      },
+      "featured_media": 5870,
+      "categories": [],
+      "portfolio_category": [
+        83
+      ]
+    },
+    {
+      "id": 5670,
+      "date": "2026-08-22T01:17:55",
+      "modified": "2026-09-12T02:10:46",
+      "slug": "k-villa-furniture-selection",
+      "link": "https://attracta.co.jp/journal/k-villa-furniture-selection/",
+      "title": {
+        "rendered": "k villa / furniture selection"
+      },
+      "featured_media": 5665,
+      "categories": [],
+      "portfolio_category": [
+        82
+      ]
+    },
+    {
+      "id": 5667,
+      "date": "2026-08-12T16:38:41",
+      "modified": "2026-08-12T17:17:42",
+      "slug": "k-villa-6%e3%80%80%e7%8f%be%e5%a0%b4%e7%a2%ba%e8%aa%8d",
+      "link": "https://attracta.co.jp/journal/k-villa-6%e3%80%80%e7%8f%be%e5%a0%b4%e7%a2%ba%e8%aa%8d/",
+      "title": {
+        "rendered": "k villa #6　現場確認"
+      },
+      "featured_media": 5658,
+      "categories": [],
+      "portfolio_category": [
+        82
+      ]
+    },
+    {
+      "id": 5654,
+      "date": "2026-08-12T16:30:23",
+      "modified": "2026-08-12T17:17:46",
+      "slug": "k-villa-5",
+      "link": "https://attracta.co.jp/journal/k-villa-5/",
+      "title": {
+        "rendered": "k villa #5　上棟"
+      },
+      "featured_media": 5657,
+      "categories": [],
+      "portfolio_category": [
+        82
+      ]
+    },
+    {
+      "id": 5583,
+      "date": "2026-07-30T02:06:34",
+      "modified": "2026-08-12T15:58:29",
+      "slug": "k-villa%ef%bc%8302%e3%80%80%e5%9c%b0%e9%8e%ae%e7%a5%ad",
+      "link": "https://attracta.co.jp/journal/k-villa%ef%bc%8302%e3%80%80%e5%9c%b0%e9%8e%ae%e7%a5%ad/",
+      "title": {
+        "rendered": "k villa＃02　地鎮祭"
+      },
+      "featured_media": 5589,
+      "categories": [],
+      "portfolio_category": [
+        82
+      ]
+    },
+    {
+      "id": 4869,
+      "date": "2026-07-02T03:22:15",
+      "modified": "2026-08-12T16:01:02",
+      "slug": "k-villa-report4",
+      "link": "https://attracta.co.jp/journal/k-villa-report4/",
+      "title": {
+        "rendered": "k villa ＃4　配筋検査"
+      },
+      "featured_media": 4872,
+      "categories": [],
+      "portfolio_category": [
+        82
+      ]
+    },
+    {
+      "id": 4863,
+      "date": "2026-07-02T02:51:00",
+      "modified": "2026-07-04T02:40:27",
+      "slug": "interior-for-architectu",
+      "link": "https://attracta.co.jp/journal/interior-for-architectu/",
+      "title": {
+        "rendered": "家具・空間・インテリアについて"
+      },
+      "featured_media": 3777,
+      "categories": [],
+      "portfolio_category": [
+        84
+      ]
+    },
+    {
+      "id": 4551,
+      "date": "2026-06-30T02:58:38",
+      "modified": "2026-07-04T01:20:24",
+      "slug": "work-flow-interior",
+      "link": "https://attracta.co.jp/journal/work-flow-interior/",
+      "title": {
+        "rendered": "Work flow ( interior )"
+      },
+      "featured_media": 4552,
+      "categories": [],
+      "portfolio_category": [
+        84
+      ]
+    },
+    {
+      "id": 4495,
+      "date": "2026-06-30T01:20:15",
+      "modified": "2026-07-04T00:39:53",
+      "slug": "work-flow-architecture",
+      "link": "https://attracta.co.jp/journal/work-flow-architecture/",
+      "title": {
+        "rendered": "Work flow ( architecture )"
+      },
+      "featured_media": 4496,
+      "categories": [],
+      "portfolio_category": [
+        84
+      ]
+    },
+    {
+      "id": 5003,
+      "date": "2026-03-21T17:29:34",
+      "modified": "2026-08-12T16:01:49",
+      "slug": "k-villa-report-%ef%bc%91",
+      "link": "https://attracta.co.jp/journal/k-villa-report-%ef%bc%91/",
+      "title": {
+        "rendered": "k villa #1　伐採"
+      },
+      "featured_media": 5010,
+      "categories": [],
+      "portfolio_category": [
+        82
+      ]
+    },
+    {
+      "id": 6096,
+      "date": "2026-03-15T21:11:39",
+      "modified": "2026-10-01T23:47:14",
+      "slug": "%e5%8f%8b%e4%ba%bag%e5%ae%85-%e6%92%ae%e5%bd%b1",
+      "link": "https://attracta.co.jp/journal/%e5%8f%8b%e4%ba%bag%e5%ae%85-%e6%92%ae%e5%bd%b1/",
+      "title": {
+        "rendered": "友人g宅 撮影"
+      },
+      "featured_media": 6103,
+      "categories": [
+        86
+      ],
+      "portfolio_category": [
+        82
+      ]
+    },
+    {
+      "id": 2378,
+      "date": "2025-09-08T17:49:22",
+      "modified": "2026-07-03T16:18:26",
+      "slug": "join-sankaku-fudosan",
+      "link": "https://attracta.co.jp/journal/join-sankaku-fudosan/",
+      "title": {
+        "rendered": "日本橋さんかく不動産に参画しました"
+      },
+      "featured_media": 2917,
+      "categories": [],
+      "portfolio_category": [
+        83
+      ]
+    },
+    {
+      "id": 402,
+      "date": "2024-06-26T16:25:35",
+      "modified": "2026-07-03T16:18:07",
+      "slug": "exhibition-menmen",
+      "link": "https://attracta.co.jp/journal/exhibition-menmen/",
+      "title": {
+        "rendered": "EXHIBITION &#8220;面々&#8221;に参加します"
+      },
+      "featured_media": 2112,
+      "categories": [],
+      "portfolio_category": [
+        83
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": 48,
+      "count": 3,
+      "link": "https://attracta.co.jp/category/branding/",
+      "name": "branding",
+      "slug": "branding"
+    },
+    {
+      "id": 49,
+      "count": 2,
+      "link": "https://attracta.co.jp/category/product/",
+      "name": "product",
+      "slug": "product"
+    },
+    {
+      "id": 86,
+      "count": 16,
+      "link": "https://attracta.co.jp/category/space/",
+      "name": "space",
+      "slug": "space"
+    },
+    {
+      "id": 1,
+      "count": 0,
+      "link": "https://attracta.co.jp/category/uncategorized/",
+      "name": "Uncategorized",
+      "slug": "uncategorized"
+    }
+  ],
+  "portfolio_category": [
+    {
+      "id": 84,
+      "count": 3,
+      "link": "https://attracta.co.jp/portfolio-category/insights/",
+      "name": "INSIGHTS",
+      "slug": "insights"
+    },
+    {
+      "id": 83,
+      "count": 3,
+      "link": "https://attracta.co.jp/portfolio-category/news/",
+      "name": "NEWS",
+      "slug": "news"
+    },
+    {
+      "id": 82,
+      "count": 7,
+      "link": "https://attracta.co.jp/portfolio-category/reports/",
+      "name": "REPORTS",
+      "slug": "reports"
+    }
+  ]
+}

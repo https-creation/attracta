@@ -1,0 +1,13 @@
+
+.vp-id-28AyMJ .vp-portfolio__item-wrap .vp-portfolio__item-img-wrap::before {
+  padding-top: 66.666666666667%;
+}
+.vp-id-28AyMJ .vp-portfolio__items {
+  --vp-items__gap: 10px;
+}
+.vp-id-28AyMJ .vp-portfolio__items-style-fade {
+  --vp-items-style-fade--overlay__background: #ffffff52;
+  --vp-items-style-fade--overlay__color: #000000;
+}
+
+/*# sourceURL=vp-dynamic-styles-28AyMJ-inline-css */

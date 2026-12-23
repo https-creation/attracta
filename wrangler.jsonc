@@ -1,0 +1,6 @@
+{
+  // Preview only: no routes, custom domains, secrets or production deploy automation.
+  "name":"attracta-astro-preview",
+  "compatibility_date":"2026-12-23",
+  "assets":{"directory":"./dist","not_found_handling":"404-page"}
+}

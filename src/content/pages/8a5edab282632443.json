@@ -1,0 +1,464 @@
+{
+  "path": "/",
+  "sourceUrl": "https://attracta.co.jp/",
+  "title": "ATTRACTA | design studio",
+  "description": "ATTRACTA inc（株式会社ATTRACTA）は、洗練されたデザインと遊び心を基軸に、より良い空間・豊かな生活の創出をめざすデザインスタジオです。東京都中央区",
+  "canonical": "https://attracta.co.jp/",
+  "sourceRobots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "ogImage": "/assets/0b5ef6c3cc679206.png",
+  "status": "published",
+  "order": 0,
+  "featured": false,
+  "categories": [],
+  "seo": {
+    "title": "ATTRACTA | design studio",
+    "description": "ATTRACTA inc（株式会社ATTRACTA）は、洗練されたデザインと遊び心を基軸に、より良い空間・豊かな生活の創出をめざすデザインスタジオです。東京都中央区"
+  },
+  "bodyClass": "home blog wp-custom-logo wp-embed-responsive wp-theme-otis postx-page metaslider-plugin",
+  "stylesheets": [
+    "/assets/style-bb30c393cf6568d2.css",
+    "/assets/style-5a6770f1df77e113.css",
+    "/assets/style-e40eeb2e137827e6.css",
+    "/assets/style-ed93b3b2b77c7aa4.css",
+    "/assets/style-9aaa951bbbfdcf22.css",
+    "/assets/style-45b1d642f6e8a12d.css",
+    "/assets/style-f0717ce9e1b51663.css",
+    "/assets/style-3acc3541b4f825e2.css",
+    "/assets/style-9f6d799a3db1735f.css",
+    "/assets/style-79d63b943606008f.css",
+    "/assets/style-261ee91ef91210ae.css",
+    "/assets/style-dc810270013a27e8.css",
+    "/assets/style-932e2e44db1af38f.css",
+    "/assets/style-cca2917b4afb5a46.css",
+    "/assets/style-57392cd9aa272d82.css",
+    "/assets/style-f95d5e0c5eae7b9a.css",
+    "/assets/style-9b00a0ebfbe7e7e5.css",
+    "/assets/style-79cf7e0b2cf33ece.css",
+    "/assets/style-2723974d64b16a09.css",
+    "/assets/style-4716617b68440b36.css",
+    "/assets/style-2a21c56597d45fcf.css",
+    "/assets/style-d1ef979e7bf22a62.css",
+    "/assets/style-73db25ac7eb4bb5d.css",
+    "/assets/style-4096a59a400c2140.css",
+    "/assets/style-4812d4e2fbfa080e.css",
+    "/assets/style-788215188f0125d3.css",
+    "/assets/style-f9f51598beb4e4eb.css",
+    "/assets/style-a7dd099457c038d9.css",
+    "/assets/style-b2593d6faf1e8134.css",
+    "/assets/style-dd343141bb1ec0e0.css",
+    "/assets/style-fdfc28a93677b00a.css",
+    "/assets/style-5685fab30650abd5.css",
+    "/assets/style-f78ac88ee0c9edb6.css",
+    "/assets/style-3015afa45d8c5416.css",
+    "/assets/style-5daecfc7923fca44.css",
+    "/assets/style-87786349d75424fa.css",
+    "/assets/style-ab27bae3ee005d98.css",
+    "/assets/style-0fb7e453783ae7ba.css",
+    "/assets/style-2122d0f7bbcfe302.css",
+    "/assets/style-38cbbcffdcc7b155.css",
+    "/assets/style-d9b4a8b907b54a1a.css",
+    "/assets/style-749c74182f6bfd7f.css",
+    "/assets/style-ddf593b26d1e0a39.css",
+    "/assets/style-460873e5eea9f8b7.css",
+    "/assets/style-d26baa5d013bc5bc.css",
+    "/assets/style-4f1246b2ecdbce81.css",
+    "/assets/style-6997d980274b2ab1.css",
+    "/assets/style-171b3d6ca9d48a1a.css",
+    "/assets/style-a2758c6ebc1b50b0.css",
+    "/assets/style-d50ee027f49853a1.css",
+    "/assets/style-e21e862f44a7c65a.css",
+    "/assets/style-ec4c57590fb3c078.css",
+    "/assets/style-c6fd98231a74b06f.css",
+    "/assets/style-1924e433935d411d.css",
+    "/assets/style-a72972ba5538156d.css",
+    "/assets/style-39017b276da179d7.css",
+    "/assets/style-70460b416f35981a.css",
+    "/assets/style-97e6d79cbfb49949.css",
+    "/assets/style-006f36d9dcf0d194.css",
+    "/assets/style-d865aaac4daf54db.css",
+    "/assets/style-e3b0c44298fc1c14.css",
+    "/assets/style-e3b0c44298fc1c14.css",
+    "/assets/style-7d70a294d7285aeb.css"
+  ],
+  "legacyHtml": "<div class=\"wp-block-group hero-fullscreen snap-point is-layout-flow wp-block-group-is-layout-flow rbc-is-hidden-on-mobile\" style=\"padding-top:0;padding-right:0;padding-bottom:0;padding-left:0\"><div class=\"alignnormal rbc-is-hidden-on-mobile\"><div id=\"metaslider-id-3263\" style=\"width: 100%; margin: 0 auto;\" class=\"ml-slider-3-116-0 metaslider metaslider-flex metaslider-3263 ml-slider has-dots-nav ms-theme-blend\" role=\"region\" aria-roledescription=\"カルーセル\" aria-label=\"New Slideshow\" data-height=\"900\" data-width=\"1600\">\n    <div id=\"metaslider_container_3263\">\n        <div id=\"metaslider_3263\">\n            <ul class='slides'>\n                <li style=\"display: block; width: 100%;\" class=\"slide-5625 ms-image \" aria-roledescription=\"slide\" data-date=\"2026-08-10 18:32:21\" data-filename=\"DJI_20260213141528_0115_D-scaled-1600x900.webp\" data-slide-type=\"image\"><img src=\"/assets/36bc4d0a6f9e9215.webp\" height=\"900\" width=\"1600\" alt=\"軽井沢のRC造2階建の新築別荘。脱衣所の洗面を横から見ている。大判の石を使用し一体感のある空間である\" class=\"slider-3263 slide-5625 msDefaultImage\" title=\"DJI_20260213141528_0115_D\"></li>\n                <li style=\"display: none; width: 100%;\" class=\"slide-3274 ms-image \" aria-roledescription=\"slide\" data-date=\"2026-02-08 22:16:24\" data-filename=\"i-villa8-scaled-1600x900.jpg\" data-slide-type=\"image\"><img src=\"/assets/df8039149d275796.jpg\" height=\"900\" width=\"1600\" alt=\"軽井沢の別荘でダイニングからリビングを見る\" class=\"slider-3263 slide-3274 msDefaultImage\" title=\"軽井沢の別荘　リビング\"></li>\n                <li style=\"display: none; width: 100%;\" class=\"slide-5626 ms-image \" aria-roledescription=\"slide\" data-date=\"2026-08-10 18:32:21\" data-filename=\"ccc-1600x900.webp\" data-slide-type=\"image\"><img src=\"/assets/5b09c5a58d8612dc.webp\" height=\"900\" width=\"1600\" alt class=\"slider-3263 slide-5626 msDefaultImage\" title=\"ccc\"></li>\n                <li style=\"display: none; width: 100%;\" class=\"slide-3278 ms-image \" aria-roledescription=\"slide\" data-date=\"2026-02-08 22:16:24\" data-filename=\"DSC02646-scaled-1600x900.webp\" data-slide-type=\"image\"><img src=\"/assets/efb2fb2c848fbd25.webp\" height=\"900\" width=\"1600\" alt=\"軽井沢のRC造2階建の新築別荘のリビングソファ\" class=\"slider-3263 slide-3278 msDefaultImage\" title=\"interiors,boffi のソファがおいてあるリビング\"></li>\n                <li style=\"display: none; width: 100%;\" class=\"slide-3280 ms-image \" aria-roledescription=\"slide\" data-date=\"2026-02-08 22:16:24\" data-filename=\"0-scaled-1600x900.webp\" data-slide-type=\"image\"><img src=\"/assets/a1c5ddf62fe31966.webp\" height=\"900\" width=\"1600\" alt=\"森の中の傾斜地に建つ別荘は海が見える\" class=\"slider-3263 slide-3280 msDefaultImage\" title=\"別荘の外観\"></li>\n                <li style=\"display: none; width: 100%;\" class=\"slide-3279 ms-image \" aria-roledescription=\"slide\" data-date=\"2026-02-08 22:16:24\" data-filename=\"DSC02575-scaled-1600x900.webp\" data-slide-type=\"image\"><img src=\"/assets/db55d81ae6f42953.webp\" height=\"900\" width=\"1600\" alt=\"軽井沢のRC造2階建の新築別荘のダイニング空間はCASSINAのテーブルがある\" class=\"slider-3263 slide-3279 msDefaultImage\" title=\"CASSINAのテーブルが置いてあるダイニング\"></li>\n                <li style=\"display: none; width: 100%;\" class=\"slide-5623 ms-image \" aria-roledescription=\"slide\" data-date=\"2026-08-10 18:32:21\" data-filename=\"a3-gemini-scaled-1600x900.webp\" data-slide-type=\"image\"><img src=\"/assets/13581d1076278b35.webp\" height=\"900\" width=\"1600\" alt=\"創業500年を超える老舗版元のエントランスのショーケース兼ミュージアムのデザイン。版と扇子の制作工程を展示台・空間に落とし込んだ。\" class=\"slider-3263 slide-5623 msDefaultImage\" title=\"伊場仙のショールームビジュアルデザイン04\"></li>\n                <li style=\"display: none; width: 100%;\" class=\"slide-3275 ms-image \" aria-roledescription=\"slide\" data-date=\"2026-02-08 22:16:24\" data-filename=\"guest-villa-4-scaled-e1786502860247-1600x900.webp\" data-slide-type=\"image\"><img src=\"/assets/a09b823a5292ed9d.webp\" height=\"900\" width=\"1600\" alt class=\"slider-3263 slide-3275 msDefaultImage\" title=\"guest villa (4)\"></li>\n                <li style=\"display: none; width: 100%;\" class=\"slide-3282 ms-image \" aria-roledescription=\"slide\" data-date=\"2026-02-08 22:16:24\" data-filename=\"向斜のゲストハウス_外観2-scaled-1600x900.webp\" data-slide-type=\"image\"><img src=\"/assets/d8e5bf0b0785f6f9.webp\" height=\"900\" width=\"1600\" alt class=\"slider-3263 slide-3282 msDefaultImage\" title=\"向斜のゲストハウス_外観2\"></li>\n            </ul>\n        </div>\n        \n    </div>\n</div></div></div><div class=\"wp-block-group alignfull is-layout-constrained wp-block-group-is-layout-constrained wp-container-5 is-position-sticky rbc-is-hidden-on-mobile\"><attracta-header></attracta-header></div><div class=\"wp-block-group alignfull is-layout-flow wp-container-core-group-is-layout-744b2eda wp-block-group-is-layout-flow rbc-is-hidden-on-mobile\"><div class=\"wp-block-group alignfull snap-point is-layout-constrained wp-container-core-group-is-layout-c5016eb4 wp-block-group-is-layout-constrained\" style=\"padding-right:0;padding-left:0\"><h2 class=\"wp-block-heading has-text-align-left alignfull has-text-color has-link-color wp-elements-1\" style=\"color:#00000000;font-size:0.5rem\">ATTRACTAは、東京・日本橋を拠点に、建築・インテリア・家具・プロダクトを横断してデザインするスタジオです。住宅、別荘、ホテル、店舗などの空間設計から、特注家具、素材開発まで手がけています。</h2>\n\n<div style=\"height:180px\" aria-hidden=\"true\" class=\"wp-block-spacer\"></div>\n\n<h1 data-aos-duration=\"800\" data-aos-easing=\"ease-out-cubic\" data-aos-once=\"true\" data-aos=\"scale-in-x\" class=\"wp-block-heading alignfull has-foreground-color has-text-color has-link-color has-system-font-font-family has-x-large-font-size wp-elements-2\" style=\"margin-top:0;margin-right:var(--wp--preset--spacing--50);margin-bottom:0;margin-left:var(--wp--preset--spacing--50);padding-right:var(--wp--preset--spacing--50);padding-left:var(--wp--preset--spacing--50);font-style:normal;font-weight:100\"><strong>We’re a design studio</strong></h1>\n\n<div style=\"height:15px\" aria-hidden=\"true\" class=\"wp-block-spacer\"></div>\n\n<h2 data-aos-duration=\"800\" data-aos-easing=\"ease-out-cubic\" data-aos-once=\"true\" data-aos=\"scale-in-x\" class=\"wp-block-heading alignfull has-foreground-color has-text-color has-link-color has-system-font-font-family has-x-large-font-size wp-elements-3\" style=\"margin-top:0;margin-right:var(--wp--preset--spacing--50);margin-bottom:0;margin-left:var(--wp--preset--spacing--50);padding-right:var(--wp--preset--spacing--50);padding-left:var(--wp--preset--spacing--50);font-style:normal;font-weight:100\">Explore curiously, Think broadly, Make precisely. We look beyond existing frameworks to reconsider the relationships that shape things. By drawing together perspectives, cultures, technologies, and possibilities from different fields, we give form to new ways of being. ΛTTRΛCTΛ is a field of attraction—generating change, connection, and things that draw people in.</h2>\n\n<div style=\"height:30px\" aria-hidden=\"true\" class=\"wp-block-spacer\"></div>\n\n<h2 data-aos-duration=\"800\" data-aos-easing=\"ease-out-cubic\" data-aos-once=\"true\" data-aos=\"scale-in-x\" class=\"wp-block-heading alignfull has-foreground-color has-text-color has-link-color has-system-font-font-family has-medium-font-size wp-elements-4\" style=\"margin-top:0;margin-right:var(--wp--preset--spacing--50);margin-bottom:0;margin-left:var(--wp--preset--spacing--50);padding-right:var(--wp--preset--spacing--50);padding-left:var(--wp--preset--spacing--50)\">すでにある枠組みの奥にある、ものごとの関係を捉え直す。<br>視点、機能、文化、技術。多様な領域を横断し、それぞれの可能性を引き寄せ合いながら、そこにまだないあり方を確かなかたちへと結んでいきます。<br>ΛTTRΛCTΛ は、意味を固定せず、変化と接続を生み出し続ける「引力」としての場です。<br>人が”思わず惹きつけられる”を、デザインで実現します。</h2></div>\n\n<div class=\"wp-block-group alignfull snap-point is-layout-constrained wp-container-core-group-is-layout-cd106c04 wp-block-group-is-layout-constrained\" style=\"margin-top:0;margin-bottom:0;padding-top:0;padding-right:0;padding-bottom:0;padding-left:0\"><div style=\"height:220px\" aria-hidden=\"true\" class=\"wp-block-spacer\"></div>\n\n<div class=\"wp-block-columns alignfull is-layout-flex wp-container-core-columns-is-layout-9ba6dbca wp-block-columns-is-layout-flex\"><div class=\"wp-block-column is-layout-flow wp-block-column-is-layout-flow\" style=\"flex-basis:50%\"><h2 data-aos-duration=\"800\" data-aos-easing=\"ease-out-cubic\" data-aos-once=\"true\" data-aos=\"scale-in-x\" class=\"wp-block-heading has-text-align-right alignfull has-medium-font-size\" style=\"margin-top:var(--wp--preset--spacing--40);margin-right:var(--wp--preset--spacing--50);margin-bottom:var(--wp--preset--spacing--40);margin-left:var(--wp--preset--spacing--50);padding-right:var(--wp--preset--spacing--50);padding-left:var(--wp--preset--spacing--50)\"><strong>SERVICE</strong></h2></div>\n\n<div class=\"wp-block-column is-layout-flow wp-block-column-is-layout-flow\" style=\"flex-basis:50%\"><div class=\"wp-block-group alignfull is-layout-constrained wp-block-group-is-layout-constrained\"><h2 data-aos-duration=\"800\" data-aos-easing=\"ease-out-cubic\" data-aos-once=\"true\" data-aos=\"scale-in-x\" class=\"wp-block-heading alignfull has-medium-font-size\" style=\"border-top-width:1px;margin-top:0;margin-right:var(--wp--preset--spacing--50);margin-bottom:0;margin-left:var(--wp--preset--spacing--50);padding-top:var(--wp--preset--spacing--40);padding-right:var(--wp--preset--spacing--50);padding-bottom:0;padding-left:var(--wp--preset--spacing--50)\"><span style=\"text-decoration: underline;\">Architecture</span></h2>\n\n<p data-aos-duration=\"800\" data-aos-easing=\"ease-out-cubic\" data-aos-once=\"true\" data-aos=\"scale-in-x\" class=\"alignfull has-primary-color has-text-color has-link-color has-small-font-size wp-elements-5 wp-block-paragraph\" style=\"border-bottom-width:1px;margin-top:0;margin-right:var(--wp--preset--spacing--50);margin-bottom:0;margin-left:var(--wp--preset--spacing--50);padding-right:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--40);padding-left:var(--wp--preset--spacing--50)\">住宅、別荘、宿泊施設等の建築設計</p>\n\n<h3 data-aos-duration=\"800\" data-aos-easing=\"ease-out-cubic\" data-aos-once=\"true\" data-aos=\"scale-in-x\" class=\"wp-block-heading alignfull has-medium-font-size\" style=\"margin-top:0;margin-right:var(--wp--preset--spacing--50);margin-bottom:0;margin-left:var(--wp--preset--spacing--50);padding-top:var(--wp--preset--spacing--40);padding-right:var(--wp--preset--spacing--50);padding-left:var(--wp--preset--spacing--50)\"><span style=\"text-decoration: underline;\">Interior</span></h3>\n\n<p data-aos-duration=\"800\" data-aos-easing=\"ease-out-cubic\" data-aos-once=\"true\" data-aos=\"scale-in-x\" class=\"alignfull has-primary-color has-text-color has-link-color has-small-font-size wp-elements-6 wp-block-paragraph\" style=\"border-bottom-width:1px;margin-top:0;margin-right:var(--wp--preset--spacing--50);margin-bottom:0;margin-left:var(--wp--preset--spacing--50);padding-right:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--40);padding-left:var(--wp--preset--spacing--50)\">店舗、ホテル等のインテリア・内装設計</p>\n\n<h3 data-aos-duration=\"800\" data-aos-easing=\"ease-out-cubic\" data-aos-once=\"true\" data-aos=\"scale-in-x\" class=\"wp-block-heading alignfull has-medium-font-size\" style=\"margin-top:0;margin-right:var(--wp--preset--spacing--50);margin-bottom:0;margin-left:var(--wp--preset--spacing--50);padding-top:var(--wp--preset--spacing--40);padding-right:var(--wp--preset--spacing--50);padding-left:var(--wp--preset--spacing--50)\"><span style=\"text-decoration: underline;\">Furniture &amp; FFE</span></h3>\n\n<p data-aos-duration=\"800\" data-aos-easing=\"ease-out-cubic\" data-aos-once=\"true\" data-aos=\"scale-in-x\" class=\"alignfull has-primary-color has-text-color has-link-color has-small-font-size wp-elements-7 wp-block-paragraph\" style=\"border-bottom-width:1px;margin-top:0;margin-right:var(--wp--preset--spacing--50);margin-bottom:0;margin-left:var(--wp--preset--spacing--50);padding-right:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--40);padding-left:var(--wp--preset--spacing--50)\">特注家具、照明、アート、家具・備品の選定とディレクション</p>\n\n<h3 data-aos-duration=\"800\" data-aos-easing=\"ease-out-cubic\" data-aos-once=\"true\" data-aos=\"scale-in-x\" class=\"wp-block-heading alignfull has-medium-font-size\" style=\"margin-top:0;margin-right:var(--wp--preset--spacing--50);margin-bottom:0;margin-left:var(--wp--preset--spacing--50);padding-top:var(--wp--preset--spacing--40);padding-right:var(--wp--preset--spacing--50);padding-left:var(--wp--preset--spacing--50)\"><span style=\"text-decoration: underline;\">Research &amp; Development</span></h3>\n\n<p data-aos-duration=\"800\" data-aos-easing=\"ease-out-cubic\" data-aos-once=\"true\" data-aos=\"scale-in-x\" class=\"alignfull has-primary-color has-text-color has-link-color has-small-font-size wp-elements-8 wp-block-paragraph\" style=\"border-bottom-width:1px;margin-top:0;margin-right:var(--wp--preset--spacing--50);margin-bottom:0;margin-left:var(--wp--preset--spacing--50);padding-right:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--40);padding-left:var(--wp--preset--spacing--50)\">素材、プロダクト、技術を起点とした研究・開発<br>まちづくりや文化構想の計画・実践</p>\n\n<h3 data-aos-duration=\"800\" data-aos-easing=\"ease-out-cubic\" data-aos-once=\"true\" data-aos=\"scale-in-x\" class=\"wp-block-heading alignfull has-medium-font-size\" style=\"margin-top:0;margin-right:var(--wp--preset--spacing--50);margin-bottom:0;margin-left:var(--wp--preset--spacing--50);padding-top:var(--wp--preset--spacing--40);padding-right:var(--wp--preset--spacing--50);padding-left:var(--wp--preset--spacing--50)\"><span style=\"text-decoration: underline;\">Branding</span></h3>\n\n<p data-aos-duration=\"800\" data-aos-easing=\"ease-out-cubic\" data-aos-once=\"true\" data-aos=\"scale-in-x\" class=\"alignfull has-primary-color has-text-color has-link-color has-small-font-size wp-elements-9 wp-block-paragraph\" style=\"border-bottom-width:1px;margin-top:0;margin-right:var(--wp--preset--spacing--50);margin-bottom:0;margin-left:var(--wp--preset--spacing--50);padding-right:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--40);padding-left:var(--wp--preset--spacing--50)\">コンセプトメイキング、VI、グラフィック、空間体験の設計とディレクション</p>\n\n<h3 data-aos-duration=\"800\" data-aos-easing=\"ease-out-cubic\" data-aos-once=\"true\" data-aos=\"scale-in-x\" class=\"wp-block-heading alignfull has-medium-font-size\" style=\"margin-top:0;margin-right:var(--wp--preset--spacing--50);margin-bottom:0;margin-left:var(--wp--preset--spacing--50);padding-top:var(--wp--preset--spacing--80);padding-right:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--80);padding-left:var(--wp--preset--spacing--50)\"><a href=\"/projects/\" data-type=\"page\" data-id=\"4414\">&gt;view more</a></h3></div></div></div></div>\n\n<div class=\"wp-block-group alignfull snap-point is-layout-constrained wp-block-group-is-layout-constrained\" style=\"padding-top:0;padding-bottom:0\"><div data-aos-duration=\"800\" data-aos-easing=\"ease-out-cubic\" data-aos-once=\"true\" data-aos=\"scale-in-x\" class=\"wp-block-columns alignfull is-layout-flex wp-container-core-columns-is-layout-c64e3b09 wp-block-columns-is-layout-flex\" style=\"margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--80);padding-bottom:var(--wp--preset--spacing--80)\"><div class=\"wp-block-column is-vertically-aligned-center is-layout-flow wp-block-column-is-layout-flow\" style=\"padding-top:var(--wp--preset--spacing--80);padding-right:0;padding-bottom:var(--wp--preset--spacing--80);padding-left:0;flex-basis:50%\"><div class=\"wp-block-group alignfull has-foreground-color has-text-color has-link-color wp-elements-10 is-layout-constrained wp-block-group-is-layout-constrained\"><h2 data-aos-duration=\"800\" data-aos-easing=\"ease-out-cubic\" data-aos-once=\"true\" data-aos=\"scale-in-x\" class=\"wp-block-heading has-text-align-left has-foreground-color has-text-color has-link-color has-medium-font-size wp-elements-11\" style=\"padding-top:var(--wp--preset--spacing--30);padding-right:var(--wp--preset--spacing--80);padding-bottom:var(--wp--preset--spacing--30);padding-left:var(--wp--preset--spacing--80)\"><a href=\"/villa-second-house-design/\" data-type=\"link\" data-id=\"https://attracta.co.jp/villa-second-house-design/\"><strong>別荘建築やセカンドハウスのデザイン・設計</strong></a></h2>\n\n<h3 data-aos-duration=\"800\" data-aos-easing=\"ease-out-cubic\" data-aos-once=\"true\" data-aos=\"scale-in-x\" class=\"wp-block-heading has-text-align-left has-small-font-size\" style=\"padding-top:var(--wp--preset--spacing--30);padding-right:var(--wp--preset--spacing--80);padding-bottom:var(--wp--preset--spacing--30);padding-left:var(--wp--preset--spacing--80)\"><strong>design of villa/second house</strong></h3>\n\n<h3 data-aos-duration=\"800\" data-aos-easing=\"ease-out-cubic\" data-aos-once=\"true\" data-aos=\"scale-in-x\" class=\"wp-block-heading has-text-align-left has-foreground-color has-text-color has-link-color has-small-font-size wp-elements-12\" style=\"padding-top:var(--wp--preset--spacing--30);padding-right:var(--wp--preset--spacing--80);padding-bottom:var(--wp--preset--spacing--30);padding-left:var(--wp--preset--spacing--80)\">軽井沢をはじめとしたエリアにて、別荘・セカンドハウスの設計を行っています。<br>日常を離れ、自分らしい時間を過ごす場所&#8230;<br>そんなお施主様それぞれの「理想の別荘暮らし」に、丁寧に向き合いながら設計を進めます。敷地の特性や周囲の自然環境を読み解きながら、長く愛着を持って使い続けられる、唯一無二の空間をつくります。<br><br>別荘・セカンドハウスに限らず、暮らしの拠点となる住まいのご相談も承っております。<br></h3>\n\n<p data-aos-duration=\"800\" data-aos-easing=\"ease-out-cubic\" data-aos-once=\"true\" data-aos=\"scale-in-x\" class=\"has-text-align-left has-foreground-color has-text-color has-link-color has-small-font-size wp-elements-13 wp-block-paragraph\" style=\"margin-right:0;margin-left:0;padding-right:var(--wp--preset--spacing--80);padding-left:var(--wp--preset--spacing--80)\"><a href=\"/villa-second-house-design/\" data-type=\"page\" data-id=\"4078\"><strong>read more→</strong></a></p></div></div>\n\n<div class=\"wp-block-column is-layout-flow wp-block-column-is-layout-flow\" style=\"padding-top:var(--wp--preset--spacing--80);padding-bottom:var(--wp--preset--spacing--80);flex-basis:50%\"><div class=\"wp-block-visual-portfolio alignfull\">\n<div class=\"vp-portfolio vp-uid-50706a0b vp-id-1YxVBe\"\n\tdata-vp-layout=\"slider\" data-vp-content-source=\"images\" data-vp-items-style=\"fade\" data-vp-items-click-action=\"url\" data-vp-items-gap=\"3\" data-vp-items-gap-vertical=\"\" data-vp-pagination=\"load-more\" data-vp-next-page-url=\"\" data-vp-random-seed=\"719369103\" data-vp-slider-effect=\"fade\" data-vp-slider-items-height=\"70%\" data-vp-slider-items-min-height=\"\" data-vp-slider-slides-per-view=\"3\" data-vp-slider-speed=\"1.6\" data-vp-slider-autoplay=\"0.4\" data-vp-slider-autoplay-hover-pause=\"false\" data-vp-slider-centered-slides=\"false\" data-vp-slider-loop=\"true\" data-vp-slider-free-mode=\"false\" data-vp-slider-free-mode-sticky=\"false\" data-vp-slider-arrows=\"false\" data-vp-slider-bullets=\"false\" data-vp-slider-bullets-dynamic=\"false\" data-vp-slider-mousewheel=\"false\" data-vp-slider-thumbnails=\"false\" >\n\t<div class=\"vp-portfolio__preloader-wrap\">\n\t\t<div class=\"vp-portfolio__preloader\">\n\t\t\t<svg width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\">\n\t\t\t\t<rect width=\"20\" height=\"20\" rx=\"10\" fill=\"black\" ></rect>\n\t\t\t\t<path d=\"M11.5062 13.9L14.0488 6.59998H11.6894L9.39999 13.9H11.5062Z\" fill=\"url(#vpf-preloader-gradient-6)\" ></path>\n\t\t\t\t<path d=\"M8.54255 13.9L5.99999 6.59998H8.35932L10.6488 13.9H8.54255Z\" fill=\"white\" ></path>\n\t\t\t\t<defs>\n\t\t\t\t\t<linearGradient id=\"vpf-preloader-gradient-6\" x1=\"12.9\" y1=\"6.59998\" x2=\"6.59999\" y2=\"15.4\" gradientUnits=\"userSpaceOnUse\">\n\t\t\t\t\t\t<stop offset=\"0\" stop-color=\"white\" ></stop>\n\t\t\t\t\t\t<stop offset=\"1\" stop-color=\"white\" stop-opacity=\"0\" ></stop>\n\t\t\t\t\t</linearGradient>\n\t\t\t\t</defs>\n\t\t\t</svg>\n\t\t</div>\n\t</div>\n\t\t<div class=\"vp-portfolio__items-wrap\">\n\t\t\t\n<div class=\"vp-portfolio__items vp-portfolio__items-style-fade vp-portfolio__items-show-overlay-hover\">\n\n\t\t<div\t\tclass=\"vp-portfolio__item-wrap vp-portfolio__item-uid-fab4b22b\" data-vp-filter=\"\" \t\t>\n\t\t\t\t\t\t\t\t\t<figure class=\"vp-portfolio__item\">\n\t\t\t\t\n<div class=\"vp-portfolio__item-img-wrap\">\n\t<div class=\"vp-portfolio__item-img\">\n\t\t\t<a href=\"/villa-second-house-design/\" aria-label=\"Open image\">\n\t\n\t\t<img alt=\"長野県軽井沢に建つ別荘・保養所の内観\" class=\"wp-image-3580\" height=\"2560\" loading=\"eager\" src=\"/assets/0a11ad3ea5cbc348.webp\" width=\"1920\">\n\t\t</a>\t</div>\n</div>\n\t<div class=\"vp-portfolio__item-overlay\">\n\t\t\t<a href=\"/villa-second-house-design/\" tabindex=\"-1\" class=\"vp-portfolio__item-meta\" aria-label=\"Open image\">\n\t\t\t</a>\t</div>\n\t\t\t\t</figure>\n\t\t\t\t\t</div>\n\t\t\n\t\t<div\t\tclass=\"vp-portfolio__item-wrap vp-portfolio__item-uid-6f88c4e0\" data-vp-filter=\"\" \t\t>\n\t\t\t\t\t\t\t\t\t<figure class=\"vp-portfolio__item\">\n\t\t\t\t\n<div class=\"vp-portfolio__item-img-wrap\">\n\t<div class=\"vp-portfolio__item-img\">\n\t\t\t<a href=\"/villa-second-house-design/\" aria-label=\"Open image\">\n\t\n\t\t<img alt=\"軽井沢の別荘の寝室のデスク\" class=\"wp-image-3744\" height=\"2880\" loading=\"eager\" src=\"/assets/94327cb59e77f7b5.jpg\" width=\"1920\">\n\t\t</a>\t</div>\n</div>\n\t<div class=\"vp-portfolio__item-overlay\">\n\t\t\t<a href=\"/villa-second-house-design/\" tabindex=\"-1\" class=\"vp-portfolio__item-meta\" aria-label=\"Open image\">\n\t\t\t</a>\t</div>\n\t\t\t\t</figure>\n\t\t\t\t\t</div>\n\t\t\n\t\t<div\t\tclass=\"vp-portfolio__item-wrap vp-portfolio__item-uid-14870816\" data-vp-filter=\"\" \t\t>\n\t\t\t\t\t\t\t\t\t<figure class=\"vp-portfolio__item\">\n\t\t\t\t\n<div class=\"vp-portfolio__item-img-wrap\">\n\t<div class=\"vp-portfolio__item-img\">\n\t\t\t<a href=\"/villa-second-house-design/\" aria-label=\"Open image\">\n\t\n\t\t<img alt=\"森の中の傾斜地に建つ別荘は海が見える\" class=\"wp-image-3531\" height=\"1920\" loading=\"eager\" src=\"/assets/9502d7a602eb950b.webp\" width=\"1920\">\n\t\t</a>\t</div>\n</div>\n\t<div class=\"vp-portfolio__item-overlay\">\n\t\t\t<a href=\"/villa-second-house-design/\" tabindex=\"-1\" class=\"vp-portfolio__item-meta\" aria-label=\"Open image\">\n\t\t\t</a>\t</div>\n\t\t\t\t</figure>\n\t\t\t\t\t</div>\n\t\t\n\t\t<div\t\tclass=\"vp-portfolio__item-wrap vp-portfolio__item-uid-5d8a56bb\" data-vp-filter=\"\" \t\t>\n\t\t\t\t\t\t\t\t\t<figure class=\"vp-portfolio__item\">\n\t\t\t\t\n<div class=\"vp-portfolio__item-img-wrap\">\n\t<div class=\"vp-portfolio__item-img\">\n\t\t\t<a href=\"/villa-second-house-design/\" aria-label=\"Open image\">\n\t\n\t\t<img alt=\"軽井沢のRC造2階建の新築別荘の外観は、１F部分が黒いタイルで２Fは白いタイル。切替わりがはっきりして２Fが浮いているように見える\" class=\"wp-image-3491\" height=\"2880\" loading=\"eager\" src=\"/assets/54c6e0a1d886ab4f.webp\" width=\"1920\">\n\t\t</a>\t</div>\n</div>\n\t<div class=\"vp-portfolio__item-overlay\">\n\t\t\t<a href=\"/villa-second-house-design/\" tabindex=\"-1\" class=\"vp-portfolio__item-meta\" aria-label=\"Open image\">\n\t\t\t</a>\t</div>\n\t\t\t\t</figure>\n\t\t\t\t\t</div>\n\t\t\n\t\t<div\t\tclass=\"vp-portfolio__item-wrap vp-portfolio__item-uid-40d4b8fe\" data-vp-filter=\"\" \t\t>\n\t\t\t\t\t\t\t\t\t<figure class=\"vp-portfolio__item\">\n\t\t\t\t\n<div class=\"vp-portfolio__item-img-wrap\">\n\t<div class=\"vp-portfolio__item-img\">\n\t\t\t<a href=\"/villa-second-house-design/\" aria-label=\"Open image\">\n\t\n\t\t<img alt=\"軽井沢のRC造2階建の新築別荘のリビング空間は壁面テレビと間接照明が映える。間接照明で高級感を演出\" class=\"wp-image-3779\" height=\"1280\" loading=\"eager\" src=\"/assets/a311c62d44f93025.webp\" width=\"1920\">\n\t\t</a>\t</div>\n</div>\n\t<div class=\"vp-portfolio__item-overlay\">\n\t\t\t<a href=\"/villa-second-house-design/\" tabindex=\"-1\" class=\"vp-portfolio__item-meta\" aria-label=\"Open image\">\n\t\t\t</a>\t</div>\n\t\t\t\t</figure>\n\t\t\t\t\t</div>\n\t\t\n\t\t<div class=\"vp-portfolio__item-wrap vp-portfolio__item-uid-600dc726\" data-vp-filter style=\"--vp-images__object-position: 48% 73%;\">\n\t\t\t\t\t\t\t\t\t<figure class=\"vp-portfolio__item\">\n\t\t\t\t\n<div class=\"vp-portfolio__item-img-wrap\">\n\t<div class=\"vp-portfolio__item-img\">\n\t\t\t<a href=\"/villa-second-house-design/\" aria-label=\"Open image\">\n\t\n\t\t<img alt class=\"wp-image-3476\" height=\"2880\" loading=\"eager\" src=\"/assets/8b0b5728548a7f45.webp\" width=\"1920\">\n\t\t</a>\t</div>\n</div>\n\t<div class=\"vp-portfolio__item-overlay\">\n\t\t\t<a href=\"/villa-second-house-design/\" tabindex=\"-1\" class=\"vp-portfolio__item-meta\" aria-label=\"Open image\">\n\t\t\t</a>\t</div>\n\t\t\t\t</figure>\n\t\t\t\t\t</div>\n\t\t\n</div>\n\t\t</div>\n\t\t\n</div>\n</div></div></div></div>\n\n<div class=\"wp-block-group alignfull snap-point is-layout-constrained wp-block-group-is-layout-constrained\"><div style=\"height:15px\" aria-hidden=\"true\" class=\"wp-block-spacer\"></div>\n\n<div data-aos-duration=\"800\" data-aos-easing=\"ease-out-cubic\" data-aos-once=\"true\" data-aos=\"scale-in-x\" class=\"wp-block-columns alignfull has-white-background-color has-background is-layout-flex wp-container-core-columns-is-layout-078f6d2c wp-block-columns-is-layout-flex\" style=\"padding-top:var(--wp--preset--spacing--80);padding-bottom:var(--wp--preset--spacing--80)\"><div class=\"wp-block-column is-layout-flow wp-block-column-is-layout-flow\" style=\"padding-top:var(--wp--preset--spacing--80);padding-bottom:var(--wp--preset--spacing--80);flex-basis:50%\"><div class=\"wp-block-visual-portfolio alignfull\">\n<div class=\"vp-portfolio vp-uid-9cd865e6 vp-id-cCtgd\"\n\tdata-vp-layout=\"slider\" data-vp-content-source=\"images\" data-vp-items-style=\"fade\" data-vp-items-click-action=\"url\" data-vp-items-gap=\"5\" data-vp-items-gap-vertical=\"\" data-vp-pagination=\"load-more\" data-vp-next-page-url=\"\" data-vp-random-seed=\"719369103\" data-vp-slider-effect=\"fade\" data-vp-slider-items-height=\"70%\" data-vp-slider-items-min-height=\"\" data-vp-slider-slides-per-view=\"3\" data-vp-slider-speed=\"1.5\" data-vp-slider-autoplay=\"0.4\" data-vp-slider-autoplay-hover-pause=\"false\" data-vp-slider-centered-slides=\"false\" data-vp-slider-loop=\"true\" data-vp-slider-free-mode=\"false\" data-vp-slider-free-mode-sticky=\"true\" data-vp-slider-arrows=\"false\" data-vp-slider-bullets=\"false\" data-vp-slider-bullets-dynamic=\"false\" data-vp-slider-mousewheel=\"false\" data-vp-slider-thumbnails=\"false\" >\n\t<div class=\"vp-portfolio__preloader-wrap\">\n\t\t<div class=\"vp-portfolio__preloader\">\n\t\t\t<svg width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\">\n\t\t\t\t<rect width=\"20\" height=\"20\" rx=\"10\" fill=\"black\" ></rect>\n\t\t\t\t<path d=\"M11.5062 13.9L14.0488 6.59998H11.6894L9.39999 13.9H11.5062Z\" fill=\"url(#vpf-preloader-gradient-7)\" ></path>\n\t\t\t\t<path d=\"M8.54255 13.9L5.99999 6.59998H8.35932L10.6488 13.9H8.54255Z\" fill=\"white\" ></path>\n\t\t\t\t<defs>\n\t\t\t\t\t<linearGradient id=\"vpf-preloader-gradient-7\" x1=\"12.9\" y1=\"6.59998\" x2=\"6.59999\" y2=\"15.4\" gradientUnits=\"userSpaceOnUse\">\n\t\t\t\t\t\t<stop offset=\"0\" stop-color=\"white\" ></stop>\n\t\t\t\t\t\t<stop offset=\"1\" stop-color=\"white\" stop-opacity=\"0\" ></stop>\n\t\t\t\t\t</linearGradient>\n\t\t\t\t</defs>\n\t\t\t</svg>\n\t\t</div>\n\t</div>\n\t\t<div class=\"vp-portfolio__items-wrap\">\n\t\t\t\n<div class=\"vp-portfolio__items vp-portfolio__items-style-fade vp-portfolio__items-show-overlay-hover\">\n\n\t\t<div\t\tclass=\"vp-portfolio__item-wrap vp-portfolio__item-uid-313e7ad0\" data-vp-filter=\"\" \t\t>\n\t\t\t\t\t\t\t\t\t<figure class=\"vp-portfolio__item\">\n\t\t\t\t\n<div class=\"vp-portfolio__item-img-wrap\">\n\t<div class=\"vp-portfolio__item-img\">\n\t\t\t<a href=\"/furniture-fee/\" aria-label=\"i villa / karuizawa\">\n\t\n\t\t<img alt class=\"wp-image-3421\" height=\"1280\" loading=\"eager\" src=\"/assets/1c53a0ac8f1cd134.webp\" width=\"1920\">\n\t\t</a>\t</div>\n</div>\n\t<div class=\"vp-portfolio__item-overlay\">\n\t\t\t<a href=\"/furniture-fee/\" tabindex=\"-1\" class=\"vp-portfolio__item-meta\" aria-label=\"i villa / karuizawa\">\n\t\t\t</a>\t</div>\n\t\t\t\t</figure>\n\t\t\t\t\t</div>\n\t\t\n\t\t<div\t\tclass=\"vp-portfolio__item-wrap vp-portfolio__item-uid-aaabf60f\" data-vp-filter=\"\" \t\t>\n\t\t\t\t\t\t\t\t\t<figure class=\"vp-portfolio__item\">\n\t\t\t\t\n<div class=\"vp-portfolio__item-img-wrap\">\n\t<div class=\"vp-portfolio__item-img\">\n\t\t\t<a href=\"/furniture-fee/\" aria-label=\"i villa / karuizawa\">\n\t\n\t\t<img alt=\"軽井沢のRC造2階建の新築別荘のダイニング空間はCASSINAのテーブルがあり、奥にはキッチンが見える\" class=\"wp-image-3776\" height=\"1280\" loading=\"eager\" src=\"/assets/cadc0eac9e3d4866.jpg\" width=\"1920\">\n\t\t</a>\t</div>\n</div>\n\t<div class=\"vp-portfolio__item-overlay\">\n\t\t\t<a href=\"/furniture-fee/\" tabindex=\"-1\" class=\"vp-portfolio__item-meta\" aria-label=\"i villa / karuizawa\">\n\t\t\t</a>\t</div>\n\t\t\t\t</figure>\n\t\t\t\t\t</div>\n\t\t\n\t\t<div\t\tclass=\"vp-portfolio__item-wrap vp-portfolio__item-uid-63bde391\" data-vp-filter=\"\" \t\t>\n\t\t\t\t\t\t\t\t\t<figure class=\"vp-portfolio__item\">\n\t\t\t\t\n<div class=\"vp-portfolio__item-img-wrap\">\n\t<div class=\"vp-portfolio__item-img\">\n\t\t\t<a href=\"/furniture-fee/\" aria-label=\"向斜のゲストハウス\">\n\t\n\t\t<img alt=\"長野県軽井沢に建つ別荘・保養所の内観\" class=\"wp-image-3583\" height=\"2560\" loading=\"eager\" src=\"/assets/44991e0cd4bfffd2.webp\" width=\"1920\">\n\t\t</a>\t</div>\n</div>\n\t<div class=\"vp-portfolio__item-overlay\">\n\t\t\t<a href=\"/furniture-fee/\" tabindex=\"-1\" class=\"vp-portfolio__item-meta\" aria-label=\"向斜のゲストハウス\">\n\t\t\t</a>\t</div>\n\t\t\t\t</figure>\n\t\t\t\t\t</div>\n\t\t\n\t\t<div\t\tclass=\"vp-portfolio__item-wrap vp-portfolio__item-uid-4b10ba55\" data-vp-filter=\"\" \t\t>\n\t\t\t\t\t\t\t\t\t<figure class=\"vp-portfolio__item\">\n\t\t\t\t\n<div class=\"vp-portfolio__item-img-wrap\">\n\t<div class=\"vp-portfolio__item-img\">\n\t\t\t<a href=\"/furniture-fee/\" aria-label=\"i villa / karuizawa\">\n\t\n\t\t<img alt=\"軽井沢のRC造2階建の新築別荘のリビングソファ\" class=\"wp-image-3780\" height=\"1280\" loading=\"eager\" src=\"/assets/47b9629593017ec3.webp\" width=\"1920\">\n\t\t</a>\t</div>\n</div>\n\t<div class=\"vp-portfolio__item-overlay\">\n\t\t\t<a href=\"/furniture-fee/\" tabindex=\"-1\" class=\"vp-portfolio__item-meta\" aria-label=\"i villa / karuizawa\">\n\t\t\t</a>\t</div>\n\t\t\t\t</figure>\n\t\t\t\t\t</div>\n\t\t\n\t\t<div\t\tclass=\"vp-portfolio__item-wrap vp-portfolio__item-uid-7b5963f6\" data-vp-filter=\"\" \t\t>\n\t\t\t\t\t\t\t\t\t<figure class=\"vp-portfolio__item\">\n\t\t\t\t\n<div class=\"vp-portfolio__item-img-wrap\">\n\t<div class=\"vp-portfolio__item-img\">\n\t\t\t<a href=\"/furniture-fee/\" aria-label=\"i villa / karuizawa\">\n\t\n\t\t<img alt=\"軽井沢のRC造2階建の新築別荘。特注家具のフロアリビングソファの寄りの見え。クッションはレザーと座クッションを採用\" class=\"wp-image-3420\" height=\"1280\" loading=\"eager\" src=\"/assets/c3a2062846d23126.webp\" width=\"1920\">\n\t\t</a>\t</div>\n</div>\n\t<div class=\"vp-portfolio__item-overlay\">\n\t\t\t<a href=\"/furniture-fee/\" tabindex=\"-1\" class=\"vp-portfolio__item-meta\" aria-label=\"i villa / karuizawa\">\n\t\t\t</a>\t</div>\n\t\t\t\t</figure>\n\t\t\t\t\t</div>\n\t\t\n\t\t<div\t\tclass=\"vp-portfolio__item-wrap vp-portfolio__item-uid-282c6059\" data-vp-filter=\"\" \t\t>\n\t\t\t\t\t\t\t\t\t<figure class=\"vp-portfolio__item\">\n\t\t\t\t\n<div class=\"vp-portfolio__item-img-wrap\">\n\t<div class=\"vp-portfolio__item-img\">\n\t\t\t<a href=\"/furniture-fee/\" aria-label=\"i villa / karuizawa\">\n\t\n\t\t<img alt=\"軽井沢のRC造2階建の新築別荘のリビング空間は壁面テレビと間接照明が映える\" class=\"wp-image-3777\" height=\"1280\" loading=\"eager\" src=\"/assets/e6f1758e548e0bec.webp\" width=\"1920\">\n\t\t</a>\t</div>\n</div>\n\t<div class=\"vp-portfolio__item-overlay\">\n\t\t\t<a href=\"/furniture-fee/\" tabindex=\"-1\" class=\"vp-portfolio__item-meta\" aria-label=\"i villa / karuizawa\">\n\t\t\t</a>\t</div>\n\t\t\t\t</figure>\n\t\t\t\t\t</div>\n\t\t\n\t\t<div\t\tclass=\"vp-portfolio__item-wrap vp-portfolio__item-uid-85f35478\" data-vp-filter=\"\" \t\t>\n\t\t\t\t\t\t\t\t\t<figure class=\"vp-portfolio__item\">\n\t\t\t\t\n<div class=\"vp-portfolio__item-img-wrap\">\n\t<div class=\"vp-portfolio__item-img\">\n\t\t\t<a href=\"/furniture-fee/\" aria-label=\"i villa / karuizawa\">\n\t\n\t\t<img alt=\"軽井沢のRC造2階建の新築別荘のダイニング空間はCASSINAのテーブルがある\" class=\"wp-image-3778\" height=\"1280\" loading=\"eager\" src=\"/assets/283c437a8f4c6981.webp\" width=\"1920\">\n\t\t</a>\t</div>\n</div>\n\t<div class=\"vp-portfolio__item-overlay\">\n\t\t\t<a href=\"/furniture-fee/\" tabindex=\"-1\" class=\"vp-portfolio__item-meta\" aria-label=\"i villa / karuizawa\">\n\t\t\t</a>\t</div>\n\t\t\t\t</figure>\n\t\t\t\t\t</div>\n\t\t\n</div>\n\t\t</div>\n\t\t\n</div>\n</div></div>\n\n<div class=\"wp-block-column is-vertically-aligned-center is-layout-flow wp-block-column-is-layout-flow\" style=\"flex-basis:50%\"><div class=\"wp-block-group alignfull is-layout-constrained wp-block-group-is-layout-constrained\"><h2 data-aos-duration=\"800\" data-aos-easing=\"ease-out-cubic\" data-aos-once=\"true\" data-aos=\"scale-in-x\" class=\"wp-block-heading has-text-align-left has-black-color has-text-color has-link-color has-medium-font-size wp-elements-14\" style=\"padding-top:var(--wp--preset--spacing--30);padding-right:var(--wp--preset--spacing--80);padding-bottom:var(--wp--preset--spacing--30);padding-left:var(--wp--preset--spacing--80)\"><a href=\"/furniture-fee/\" data-type=\"link\" data-id=\"https://attracta.co.jp/furniture-fee/\"><strong>特注家具・FFE（家具・什器・備品）等のデザイン/手配</strong></a></h2>\n\n<h3 data-aos-duration=\"800\" data-aos-easing=\"ease-out-cubic\" data-aos-once=\"true\" data-aos=\"scale-in-x\" class=\"wp-block-heading has-text-align-left has-black-color has-text-color has-link-color has-small-font-size wp-elements-15\" style=\"padding-top:0;padding-right:var(--wp--preset--spacing--80);padding-bottom:var(--wp--preset--spacing--30);padding-left:var(--wp--preset--spacing--80)\">Furniture/Fixture/Equipment</h3>\n\n<h3 data-aos-duration=\"800\" data-aos-easing=\"ease-out-cubic\" data-aos-once=\"true\" data-aos=\"scale-in-x\" class=\"wp-block-heading has-text-align-left has-black-color has-text-color has-link-color has-small-font-size wp-elements-16\" style=\"padding-top:0;padding-right:var(--wp--preset--spacing--80);padding-bottom:var(--wp--preset--spacing--30);padding-left:var(--wp--preset--spacing--80)\">空間の完成度は、家具や備品の選択によって大きく変わります。<br>建築・インテリア/内装のデザイントーンに合わせた特注家具のデザイン・製作から、国内外のブランド家具・照明・ファブリックの選定・手配まで一貫して対応します。細部にまでこだわり抜いた空間づくりを、トータルでサポートします。</h3>\n\n<h3 data-aos-duration=\"800\" data-aos-easing=\"ease-out-cubic\" data-aos-once=\"true\" data-aos=\"scale-in-x\" class=\"wp-block-heading has-text-align-left has-black-color has-text-color has-link-color has-small-font-size wp-elements-17\" style=\"padding-top:var(--wp--preset--spacing--30);padding-right:var(--wp--preset--spacing--80);padding-bottom:var(--wp--preset--spacing--30);padding-left:var(--wp--preset--spacing--80)\"><a href=\"/furniture-fee/\" data-type=\"link\" data-id=\"https://attracta.co.jp/%e9%95%b7%e9%87%8e%e3%83%bb%e8%bb%bd%e4%ba%95%e6%b2%a2%e3%81%ae%e5%88%a5%e8%8d%98%e5%bb%ba%e7%af%89%ef%bd%a4%e3%82%bb%e3%82%ab%e3%83%b3%e3%83%89%e3%83%8f%e3%82%a6%e3%82%b9%e3%81%ae%e3%83%87%e3%82%b6/\">read more→</a></h3></div></div></div></div>\n\n<div class=\"wp-block-group alignfull snap-point is-layout-constrained wp-block-group-is-layout-constrained\"><div style=\"height:15px\" aria-hidden=\"true\" class=\"wp-block-spacer\"></div>\n\n<div data-aos-duration=\"800\" data-aos-easing=\"ease-out-cubic\" data-aos-once=\"true\" data-aos=\"scale-in-x\" class=\"wp-block-columns alignfull is-layout-flex wp-container-core-columns-is-layout-078f6d2c wp-block-columns-is-layout-flex\" style=\"padding-top:var(--wp--preset--spacing--80);padding-bottom:var(--wp--preset--spacing--80)\"><div class=\"wp-block-column is-vertically-aligned-center is-layout-flow wp-block-column-is-layout-flow\" style=\"flex-basis:50%\"><div class=\"wp-block-group alignfull is-layout-constrained wp-block-group-is-layout-constrained\"><h2 data-aos-duration=\"800\" data-aos-easing=\"ease-out-cubic\" data-aos-once=\"true\" data-aos=\"scale-in-x\" class=\"wp-block-heading has-text-align-left has-secondary-color has-text-color has-link-color has-medium-font-size wp-elements-18\" style=\"padding-top:var(--wp--preset--spacing--30);padding-right:var(--wp--preset--spacing--80);padding-bottom:var(--wp--preset--spacing--30);padding-left:var(--wp--preset--spacing--80)\"><a href=\"/renovation-%e6%94%b9%e4%bf%ae/\"><strong>リノベーション / 改修</strong></a></h2>\n\n<h3 data-aos-duration=\"800\" data-aos-easing=\"ease-out-cubic\" data-aos-once=\"true\" data-aos=\"scale-in-x\" class=\"wp-block-heading has-text-align-left has-foreground-color has-text-color has-link-color has-small-font-size wp-elements-19\" style=\"padding-top:0;padding-right:var(--wp--preset--spacing--80);padding-bottom:var(--wp--preset--spacing--30);padding-left:var(--wp--preset--spacing--80);font-style:normal;font-weight:200\"><strong>renovation / reform</strong></h3>\n\n<h3 data-aos-duration=\"800\" data-aos-easing=\"ease-out-cubic\" data-aos-once=\"true\" data-aos=\"scale-in-x\" class=\"wp-block-heading has-text-align-left has-foreground-color has-text-color has-link-color has-small-font-size wp-elements-20\" style=\"padding-top:0;padding-right:var(--wp--preset--spacing--80);padding-bottom:var(--wp--preset--spacing--30);padding-left:var(--wp--preset--spacing--80);font-style:normal;font-weight:200\"><strong>現状を丁寧に調査・分析し、構造的な課題を整理したうえで、お施主様の理想の暮らしに相応しい空間へと再構築します。</strong></h3>\n\n<h3 data-aos-duration=\"800\" data-aos-easing=\"ease-out-cubic\" data-aos-once=\"true\" data-aos=\"scale-in-x\" class=\"wp-block-heading has-text-align-left has-foreground-color has-text-color has-link-color has-small-font-size wp-elements-21\" style=\"padding-top:0;padding-right:var(--wp--preset--spacing--80);padding-bottom:var(--wp--preset--spacing--30);padding-left:var(--wp--preset--spacing--80);font-style:normal;font-weight:200\"><a href=\"/renovation-%e6%94%b9%e4%bf%ae/\"><strong>read more→</strong></a></h3></div></div>\n\n<div class=\"wp-block-column is-vertically-aligned-center is-layout-flow wp-block-column-is-layout-flow\" style=\"padding-top:var(--wp--preset--spacing--80);padding-right:0;padding-bottom:var(--wp--preset--spacing--80);padding-left:0;flex-basis:50%\"><div class=\"wp-block-visual-portfolio alignfull\">\n<div class=\"vp-portfolio vp-uid-c967c169 vp-id-Z1v97fE\"\n\tdata-vp-layout=\"slider\" data-vp-content-source=\"images\" data-vp-items-style=\"fade\" data-vp-items-click-action=\"\" data-vp-items-gap=\"5\" data-vp-items-gap-vertical=\"\" data-vp-pagination=\"load-more\" data-vp-next-page-url=\"\" data-vp-random-seed=\"719369103\" data-vp-slider-effect=\"fade\" data-vp-slider-items-height=\"70%\" data-vp-slider-items-min-height=\"\" data-vp-slider-slides-per-view=\"3\" data-vp-slider-speed=\"1.5\" data-vp-slider-autoplay=\"0.4\" data-vp-slider-autoplay-hover-pause=\"false\" data-vp-slider-centered-slides=\"false\" data-vp-slider-loop=\"true\" data-vp-slider-free-mode=\"false\" data-vp-slider-free-mode-sticky=\"true\" data-vp-slider-arrows=\"false\" data-vp-slider-bullets=\"false\" data-vp-slider-bullets-dynamic=\"false\" data-vp-slider-mousewheel=\"false\" data-vp-slider-thumbnails=\"false\" >\n\t<div class=\"vp-portfolio__preloader-wrap\">\n\t\t<div class=\"vp-portfolio__preloader\">\n\t\t\t<svg width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\">\n\t\t\t\t<rect width=\"20\" height=\"20\" rx=\"10\" fill=\"black\" ></rect>\n\t\t\t\t<path d=\"M11.5062 13.9L14.0488 6.59998H11.6894L9.39999 13.9H11.5062Z\" fill=\"url(#vpf-preloader-gradient-8)\" ></path>\n\t\t\t\t<path d=\"M8.54255 13.9L5.99999 6.59998H8.35932L10.6488 13.9H8.54255Z\" fill=\"white\" ></path>\n\t\t\t\t<defs>\n\t\t\t\t\t<linearGradient id=\"vpf-preloader-gradient-8\" x1=\"12.9\" y1=\"6.59998\" x2=\"6.59999\" y2=\"15.4\" gradientUnits=\"userSpaceOnUse\">\n\t\t\t\t\t\t<stop offset=\"0\" stop-color=\"white\" ></stop>\n\t\t\t\t\t\t<stop offset=\"1\" stop-color=\"white\" stop-opacity=\"0\" ></stop>\n\t\t\t\t\t</linearGradient>\n\t\t\t\t</defs>\n\t\t\t</svg>\n\t\t</div>\n\t</div>\n\t\t<div class=\"vp-portfolio__items-wrap\">\n\t\t\t\n<div class=\"vp-portfolio__items vp-portfolio__items-style-fade vp-portfolio__items-show-overlay-hover\">\n\n\t\t<div\t\tclass=\"vp-portfolio__item-wrap vp-portfolio__item-uid-ba00c373\" data-vp-filter=\"\" \t\t>\n\t\t\t\t\t\t\t\t\t<figure class=\"vp-portfolio__item\">\n\t\t\t\t\n<div class=\"vp-portfolio__item-img-wrap\">\n\t<div class=\"vp-portfolio__item-img\">\n\t\t\n\t\t<img alt=\"野方の住宅。柔らかな光が空間を満たす\" class=\"wp-image-2959\" height=\"1440\" loading=\"eager\" src=\"/assets/abe9fdb08ce5bdef.webp\" width=\"1920\">\n\t\t\t</div>\n</div>\n\t<div class=\"vp-portfolio__item-overlay\">\n\t\t\t<span\t\t class=\"vp-portfolio__item-meta\" \t>\n\t\t\t</span>\t</div>\n\t\t\t\t</figure>\n\t\t\t\t\t</div>\n\t\t\n\t\t<div\t\tclass=\"vp-portfolio__item-wrap vp-portfolio__item-uid-f067da55\" data-vp-filter=\"\" \t\t>\n\t\t\t\t\t\t\t\t\t<figure class=\"vp-portfolio__item\">\n\t\t\t\t\n<div class=\"vp-portfolio__item-img-wrap\">\n\t<div class=\"vp-portfolio__item-img\">\n\t\t\n\t\t<img alt=\"野方の住宅は光がきれい\" class=\"wp-image-2958\" height=\"1440\" loading=\"eager\" src=\"/assets/d7470379e2dd5ee4.webp\" width=\"1920\">\n\t\t\t</div>\n</div>\n\t<div class=\"vp-portfolio__item-overlay\">\n\t\t\t<span\t\t class=\"vp-portfolio__item-meta\" \t>\n\t\t\t</span>\t</div>\n\t\t\t\t</figure>\n\t\t\t\t\t</div>\n\t\t\n\t\t<div\t\tclass=\"vp-portfolio__item-wrap vp-portfolio__item-uid-241f7502\" data-vp-filter=\"\" \t\t>\n\t\t\t\t\t\t\t\t\t<figure class=\"vp-portfolio__item\">\n\t\t\t\t\n<div class=\"vp-portfolio__item-img-wrap\">\n\t<div class=\"vp-portfolio__item-img\">\n\t\t\n\t\t<img alt=\"文京区西片の戸建て住宅のフルリノベーション。洗面\" class=\"wp-image-2673\" height=\"3419\" loading=\"eager\" src=\"/assets/8e546ba31485edb7.webp\" width=\"1920\">\n\t\t\t</div>\n</div>\n\t<div class=\"vp-portfolio__item-overlay\">\n\t\t\t<span\t\t class=\"vp-portfolio__item-meta\" \t>\n\t\t\t</span>\t</div>\n\t\t\t\t</figure>\n\t\t\t\t\t</div>\n\t\t\n\t\t<div\t\tclass=\"vp-portfolio__item-wrap vp-portfolio__item-uid-ff4e6cdc\" data-vp-filter=\"\" \t\t>\n\t\t\t\t\t\t\t\t\t<figure class=\"vp-portfolio__item\">\n\t\t\t\t\n<div class=\"vp-portfolio__item-img-wrap\">\n\t<div class=\"vp-portfolio__item-img\">\n\t\t\n\t\t<img alt=\"文京区西片の戸建て住宅のフルリノベーション。リビング空間\" class=\"wp-image-2666\" height=\"1440\" loading=\"eager\" src=\"/assets/02fa6a95169b57c8.webp\" width=\"1920\">\n\t\t\t</div>\n</div>\n\t<div class=\"vp-portfolio__item-overlay\">\n\t\t\t<span\t\t class=\"vp-portfolio__item-meta\" \t>\n\t\t\t</span>\t</div>\n\t\t\t\t</figure>\n\t\t\t\t\t</div>\n\t\t\n\t\t<div\t\tclass=\"vp-portfolio__item-wrap vp-portfolio__item-uid-97b6b47b\" data-vp-filter=\"\" \t\t>\n\t\t\t\t\t\t\t\t\t<figure class=\"vp-portfolio__item\">\n\t\t\t\t\n<div class=\"vp-portfolio__item-img-wrap\">\n\t<div class=\"vp-portfolio__item-img\">\n\t\t\n\t\t<img alt=\"文京区西片の戸建て住宅のフルリノベーション。寝室収納\" class=\"wp-image-2668\" height=\"1440\" loading=\"eager\" src=\"/assets/5388e8e0fac85fd1.webp\" width=\"1920\">\n\t\t\t</div>\n</div>\n\t<div class=\"vp-portfolio__item-overlay\">\n\t\t\t<span\t\t class=\"vp-portfolio__item-meta\" \t>\n\t\t\t</span>\t</div>\n\t\t\t\t</figure>\n\t\t\t\t\t</div>\n\t\t\n</div>\n\t\t</div>\n\t\t\n</div>\n</div></div></div></div>\n\n<div class=\"wp-block-group alignfull snap-point is-layout-constrained wp-block-group-is-layout-constrained\"><div style=\"height:15px\" aria-hidden=\"true\" class=\"wp-block-spacer\"></div>\n\n<div data-aos-duration=\"800\" data-aos-easing=\"ease-out-cubic\" data-aos-once=\"true\" data-aos=\"scale-in-x\" class=\"wp-block-columns alignfull has-white-background-color has-background is-layout-flex wp-container-core-columns-is-layout-078f6d2c wp-block-columns-is-layout-flex\" style=\"padding-top:var(--wp--preset--spacing--80);padding-bottom:var(--wp--preset--spacing--80)\"><div class=\"wp-block-column is-vertically-aligned-center is-layout-flow wp-block-column-is-layout-flow\" style=\"padding-top:var(--wp--preset--spacing--80);padding-right:0;padding-bottom:var(--wp--preset--spacing--80);padding-left:0;flex-basis:50%\"><div class=\"wp-block-visual-portfolio alignfull\">\n<div class=\"vp-portfolio vp-uid-c2dca055 vp-id-Z28sscB\"\n\tdata-vp-layout=\"slider\" data-vp-content-source=\"images\" data-vp-items-style=\"fade\" data-vp-items-click-action=\"\" data-vp-items-gap=\"5\" data-vp-items-gap-vertical=\"\" data-vp-pagination=\"load-more\" data-vp-next-page-url=\"\" data-vp-random-seed=\"719369103\" data-vp-slider-effect=\"fade\" data-vp-slider-items-height=\"70%\" data-vp-slider-items-min-height=\"\" data-vp-slider-slides-per-view=\"3\" data-vp-slider-speed=\"1.5\" data-vp-slider-autoplay=\"0.4\" data-vp-slider-autoplay-hover-pause=\"false\" data-vp-slider-centered-slides=\"false\" data-vp-slider-loop=\"true\" data-vp-slider-free-mode=\"false\" data-vp-slider-free-mode-sticky=\"true\" data-vp-slider-arrows=\"false\" data-vp-slider-bullets=\"false\" data-vp-slider-bullets-dynamic=\"false\" data-vp-slider-mousewheel=\"false\" data-vp-slider-thumbnails=\"false\" >\n\t<div class=\"vp-portfolio__preloader-wrap\">\n\t\t<div class=\"vp-portfolio__preloader\">\n\t\t\t<svg width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\">\n\t\t\t\t<rect width=\"20\" height=\"20\" rx=\"10\" fill=\"black\" ></rect>\n\t\t\t\t<path d=\"M11.5062 13.9L14.0488 6.59998H11.6894L9.39999 13.9H11.5062Z\" fill=\"url(#vpf-preloader-gradient-9)\" ></path>\n\t\t\t\t<path d=\"M8.54255 13.9L5.99999 6.59998H8.35932L10.6488 13.9H8.54255Z\" fill=\"white\" ></path>\n\t\t\t\t<defs>\n\t\t\t\t\t<linearGradient id=\"vpf-preloader-gradient-9\" x1=\"12.9\" y1=\"6.59998\" x2=\"6.59999\" y2=\"15.4\" gradientUnits=\"userSpaceOnUse\">\n\t\t\t\t\t\t<stop offset=\"0\" stop-color=\"white\" ></stop>\n\t\t\t\t\t\t<stop offset=\"1\" stop-color=\"white\" stop-opacity=\"0\" ></stop>\n\t\t\t\t\t</linearGradient>\n\t\t\t\t</defs>\n\t\t\t</svg>\n\t\t</div>\n\t</div>\n\t\t<div class=\"vp-portfolio__items-wrap\">\n\t\t\t\n<div class=\"vp-portfolio__items vp-portfolio__items-style-fade vp-portfolio__items-show-overlay-hover\">\n\n\t\t<div\t\tclass=\"vp-portfolio__item-wrap vp-portfolio__item-uid-a950a5e6\" data-vp-filter=\"\" \t\t>\n\t\t\t\t\t\t\t\t\t<figure class=\"vp-portfolio__item\">\n\t\t\t\t\n<div class=\"vp-portfolio__item-img-wrap\">\n\t<div class=\"vp-portfolio__item-img\">\n\t\t\n\t\t<img alt class=\"wp-image-3798\" height=\"1024\" loading=\"eager\" src=\"/assets/e0037911edeac324.webp\" width=\"1536\">\n\t\t\t</div>\n</div>\n\t<div class=\"vp-portfolio__item-overlay\">\n\t\t\t<span\t\t class=\"vp-portfolio__item-meta\" \t>\n\t\t\t</span>\t</div>\n\t\t\t\t</figure>\n\t\t\t\t\t</div>\n\t\t\n\t\t<div class=\"vp-portfolio__item-wrap vp-portfolio__item-uid-ad218a3b\" data-vp-filter style=\"--vp-images__object-position: 26% 90%;\">\n\t\t\t\t\t\t\t\t\t<figure class=\"vp-portfolio__item\">\n\t\t\t\t\n<div class=\"vp-portfolio__item-img-wrap\">\n\t<div class=\"vp-portfolio__item-img\">\n\t\t\n\t\t<img alt class=\"wp-image-3795\" height=\"1024\" loading=\"eager\" src=\"/assets/ad1fc85c42fcd6ed.webp\" width=\"1536\">\n\t\t\t</div>\n</div>\n\t<div class=\"vp-portfolio__item-overlay\">\n\t\t\t<span\t\t class=\"vp-portfolio__item-meta\" \t>\n\t\t\t</span>\t</div>\n\t\t\t\t</figure>\n\t\t\t\t\t</div>\n\t\t\n\t\t<div\t\tclass=\"vp-portfolio__item-wrap vp-portfolio__item-uid-e337bcc0\" data-vp-filter=\"\" \t\t>\n\t\t\t\t\t\t\t\t\t<figure class=\"vp-portfolio__item\">\n\t\t\t\t\n<div class=\"vp-portfolio__item-img-wrap\">\n\t<div class=\"vp-portfolio__item-img\">\n\t\t\n\t\t<img alt=\"仕上げを検討しています\" class=\"wp-image-3799\" height=\"1080\" loading=\"eager\" src=\"/assets/a4f3bc02fb073855.webp\" width=\"1920\">\n\t\t\t</div>\n</div>\n\t<div class=\"vp-portfolio__item-overlay\">\n\t\t\t<span\t\t class=\"vp-portfolio__item-meta\" \t>\n\t\t\t</span>\t</div>\n\t\t\t\t</figure>\n\t\t\t\t\t</div>\n\t\t\n\t\t<div\t\tclass=\"vp-portfolio__item-wrap vp-portfolio__item-uid-0948f231\" data-vp-filter=\"\" \t\t>\n\t\t\t\t\t\t\t\t\t<figure class=\"vp-portfolio__item\">\n\t\t\t\t\n<div class=\"vp-portfolio__item-img-wrap\">\n\t<div class=\"vp-portfolio__item-img\">\n\t\t\n\t\t<img alt=\"透明から、反射するミラー仕上げがグラデーションで変化している仕上げ\" class=\"wp-image-3796\" height=\"1080\" loading=\"eager\" src=\"/assets/28a8a9a069e516ff.webp\" width=\"1920\">\n\t\t\t</div>\n</div>\n\t<div class=\"vp-portfolio__item-overlay\">\n\t\t\t<span\t\t class=\"vp-portfolio__item-meta\" \t>\n\t\t\t</span>\t</div>\n\t\t\t\t</figure>\n\t\t\t\t\t</div>\n\t\t\n</div>\n\t\t</div>\n\t\t\n</div>\n</div></div>\n\n<div class=\"wp-block-column is-vertically-aligned-center is-layout-flow wp-block-column-is-layout-flow\" style=\"flex-basis:50%\"><div class=\"wp-block-group alignfull is-layout-constrained wp-block-group-is-layout-constrained\"><h2 data-aos-duration=\"800\" data-aos-easing=\"ease-out-cubic\" data-aos-once=\"true\" data-aos=\"scale-in-x\" class=\"wp-block-heading has-text-align-left has-foreground-color has-text-color has-link-color has-medium-font-size wp-elements-22\" style=\"padding-top:var(--wp--preset--spacing--30);padding-right:var(--wp--preset--spacing--80);padding-bottom:var(--wp--preset--spacing--30);padding-left:var(--wp--preset--spacing--80)\"><strong><span style=\"text-decoration: underline;\">マテリアルの研究・開発</span></strong></h2>\n\n<h3 data-aos-duration=\"800\" data-aos-easing=\"ease-out-cubic\" data-aos-once=\"true\" data-aos=\"scale-in-x\" class=\"wp-block-heading has-text-align-left has-foreground-color has-text-color has-link-color has-small-font-size wp-elements-23\" style=\"padding-top:var(--wp--preset--spacing--30);padding-right:var(--wp--preset--spacing--80);padding-bottom:var(--wp--preset--spacing--30);padding-left:var(--wp--preset--spacing--80)\">Material Research＆Development</h3>\n\n<h3 data-aos-duration=\"800\" data-aos-easing=\"ease-out-cubic\" data-aos-once=\"true\" data-aos=\"scale-in-x\" class=\"wp-block-heading has-text-align-left has-foreground-color has-text-color has-link-color has-small-font-size wp-elements-24\" style=\"padding-top:var(--wp--preset--spacing--30);padding-right:var(--wp--preset--spacing--80);padding-bottom:var(--wp--preset--spacing--30);padding-left:var(--wp--preset--spacing--80)\">素材そのものと、真剣に向き合います。<br>木・コンクリート・金属など様々な素材の特性を探求し、空間やプロダクトへの新たな活用方法を常に探求しています。<br>既成の素材利用だけにとらわれず、素材の可能性を広げることで、他にはない質感や表情を空間やプロダクトに落とし込みます。</h3></div></div></div></div>\n\n<div class=\"wp-block-group alignfull snap-point is-layout-constrained wp-block-group-is-layout-constrained\"><div style=\"height:15px\" aria-hidden=\"true\" class=\"wp-block-spacer\"></div>\n\n<div data-aos-duration=\"800\" data-aos-easing=\"ease-out-cubic\" data-aos-once=\"true\" data-aos=\"scale-in-x\" class=\"wp-block-columns alignfull is-layout-flex wp-container-core-columns-is-layout-078f6d2c wp-block-columns-is-layout-flex\" style=\"padding-top:var(--wp--preset--spacing--80);padding-bottom:var(--wp--preset--spacing--80)\"><div class=\"wp-block-column is-vertically-aligned-center is-layout-flow wp-block-column-is-layout-flow\" style=\"padding-right:0;padding-left:0;flex-basis:50%\"><div class=\"wp-block-group alignfull is-layout-constrained wp-block-group-is-layout-constrained\"><h2 data-aos-duration=\"800\" data-aos-easing=\"ease-out-cubic\" data-aos-once=\"true\" data-aos=\"scale-in-x\" class=\"wp-block-heading has-text-align-left has-foreground-color has-text-color has-link-color has-medium-font-size wp-elements-25\" style=\"padding-top:var(--wp--preset--spacing--30);padding-right:var(--wp--preset--spacing--80);padding-bottom:var(--wp--preset--spacing--30);padding-left:var(--wp--preset--spacing--80)\"><strong>ブランディング/グラフィックデザイン</strong></h2>\n\n<h3 data-aos-duration=\"800\" data-aos-easing=\"ease-out-cubic\" data-aos-once=\"true\" data-aos=\"scale-in-x\" class=\"wp-block-heading has-text-align-left has-foreground-color has-text-color has-link-color has-small-font-size wp-elements-26\" style=\"padding-top:var(--wp--preset--spacing--30);padding-right:var(--wp--preset--spacing--80);padding-bottom:var(--wp--preset--spacing--30);padding-left:var(--wp--preset--spacing--80)\"><strong>branding/graphic</strong></h3>\n\n<h3 data-aos-duration=\"800\" data-aos-easing=\"ease-out-cubic\" data-aos-once=\"true\" data-aos=\"scale-in-x\" class=\"wp-block-heading has-text-align-left has-foreground-color has-text-color has-link-color has-small-font-size wp-elements-27\" style=\"padding-top:var(--wp--preset--spacing--30);padding-right:var(--wp--preset--spacing--80);padding-bottom:var(--wp--preset--spacing--30);padding-left:var(--wp--preset--spacing--80)\">ロゴ・VI（ビジュアルアイデンティティ）の構築から、名刺・印刷物・サインデザインまで、ブランドが持つべき「一貫した世界観」を戦略的に設計します。そのブランドにしかない個性と文脈を丁寧に紐解くことで、長く機能し続けるビジュアルシステムを構築します。</h3></div></div>\n\n<div class=\"wp-block-column is-layout-flow wp-block-column-is-layout-flow\" style=\"padding-top:var(--wp--preset--spacing--80);padding-bottom:var(--wp--preset--spacing--80);flex-basis:50%\"><div class=\"wp-block-visual-portfolio alignfull\">\n<div class=\"vp-portfolio vp-uid-c9d91998 vp-id-YEiAU\"\n\tdata-vp-layout=\"slider\" data-vp-content-source=\"images\" data-vp-items-style=\"fade\" data-vp-items-click-action=\"\" data-vp-items-gap=\"5\" data-vp-items-gap-vertical=\"\" data-vp-pagination=\"load-more\" data-vp-next-page-url=\"\" data-vp-random-seed=\"719369103\" data-vp-slider-effect=\"fade\" data-vp-slider-items-height=\"70%\" data-vp-slider-items-min-height=\"\" data-vp-slider-slides-per-view=\"3\" data-vp-slider-speed=\"1.5\" data-vp-slider-autoplay=\"0.6\" data-vp-slider-autoplay-hover-pause=\"false\" data-vp-slider-centered-slides=\"false\" data-vp-slider-loop=\"true\" data-vp-slider-free-mode=\"false\" data-vp-slider-free-mode-sticky=\"true\" data-vp-slider-arrows=\"false\" data-vp-slider-bullets=\"false\" data-vp-slider-bullets-dynamic=\"false\" data-vp-slider-mousewheel=\"false\" data-vp-slider-thumbnails=\"false\" >\n\t<div class=\"vp-portfolio__preloader-wrap\">\n\t\t<div class=\"vp-portfolio__preloader\">\n\t\t\t<svg width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" focusable=\"false\">\n\t\t\t\t<rect width=\"20\" height=\"20\" rx=\"10\" fill=\"black\" ></rect>\n\t\t\t\t<path d=\"M11.5062 13.9L14.0488 6.59998H11.6894L9.39999 13.9H11.5062Z\" fill=\"url(#vpf-preloader-gradient-10)\" ></path>\n\t\t\t\t<path d=\"M8.54255 13.9L5.99999 6.59998H8.35932L10.6488 13.9H8.54255Z\" fill=\"white\" ></path>\n\t\t\t\t<defs>\n\t\t\t\t\t<linearGradient id=\"vpf-preloader-gradient-10\" x1=\"12.9\" y1=\"6.59998\" x2=\"6.59999\" y2=\"15.4\" gradientUnits=\"userSpaceOnUse\">\n\t\t\t\t\t\t<stop offset=\"0\" stop-color=\"white\" ></stop>\n\t\t\t\t\t\t<stop offset=\"1\" stop-color=\"white\" stop-opacity=\"0\" ></stop>\n\t\t\t\t\t</linearGradient>\n\t\t\t\t</defs>\n\t\t\t</svg>\n\t\t</div>\n\t</div>\n\t\t<div class=\"vp-portfolio__items-wrap\">\n\t\t\t\n<div class=\"vp-portfolio__items vp-portfolio__items-style-fade vp-portfolio__items-show-overlay-hover\">\n\n\t\t<div\t\tclass=\"vp-portfolio__item-wrap vp-portfolio__item-uid-5079c594\" data-vp-filter=\"\" \t\t>\n\t\t\t\t\t\t\t\t\t<figure class=\"vp-portfolio__item\">\n\t\t\t\t\n<div class=\"vp-portfolio__item-img-wrap\">\n\t<div class=\"vp-portfolio__item-img\">\n\t\t\n\t\t<img alt class=\"wp-image-3765\" height=\"1440\" loading=\"eager\" src=\"/assets/fa2d765d9a56e8ad.webp\" width=\"1920\">\n\t\t\t</div>\n</div>\n\t<div class=\"vp-portfolio__item-overlay\">\n\t\t\t<span\t\t class=\"vp-portfolio__item-meta\" \t>\n\t\t\t</span>\t</div>\n\t\t\t\t</figure>\n\t\t\t\t\t</div>\n\t\t\n\t\t<div\t\tclass=\"vp-portfolio__item-wrap vp-portfolio__item-uid-c3da33c1\" data-vp-filter=\"\" \t\t>\n\t\t\t\t\t\t\t\t\t<figure class=\"vp-portfolio__item\">\n\t\t\t\t\n<div class=\"vp-portfolio__item-img-wrap\">\n\t<div class=\"vp-portfolio__item-img\">\n\t\t\n\t\t<img alt=\"LOGO 日本橋文化交流会のロゴデザイン\" class=\"wp-image-3763\" height=\"709\" loading=\"eager\" src=\"/assets/fd9d5ffd7ead43b9.webp\" width=\"1299\">\n\t\t\t</div>\n</div>\n\t<div class=\"vp-portfolio__item-overlay\">\n\t\t\t<span\t\t class=\"vp-portfolio__item-meta\" \t>\n\t\t\t</span>\t</div>\n\t\t\t\t</figure>\n\t\t\t\t\t</div>\n\t\t\n\t\t<div\t\tclass=\"vp-portfolio__item-wrap vp-portfolio__item-uid-f410bd9e\" data-vp-filter=\"\" \t\t>\n\t\t\t\t\t\t\t\t\t<figure class=\"vp-portfolio__item\">\n\t\t\t\t\n<div class=\"vp-portfolio__item-img-wrap\">\n\t<div class=\"vp-portfolio__item-img\">\n\t\t\n\t\t<img alt class=\"wp-image-3766\" height=\"1440\" loading=\"eager\" src=\"/assets/8661df9d82a9c681.webp\" width=\"1920\">\n\t\t\t</div>\n</div>\n\t<div class=\"vp-portfolio__item-overlay\">\n\t\t\t<span\t\t class=\"vp-portfolio__item-meta\" \t>\n\t\t\t</span>\t</div>\n\t\t\t\t</figure>\n\t\t\t\t\t</div>\n\t\t\n\t\t<div\t\tclass=\"vp-portfolio__item-wrap vp-portfolio__item-uid-60de8fd2\" data-vp-filter=\"\" \t\t>\n\t\t\t\t\t\t\t\t\t<figure class=\"vp-portfolio__item\">\n\t\t\t\t\n<div class=\"vp-portfolio__item-img-wrap\">\n\t<div class=\"vp-portfolio__item-img\">\n\t\t\n\t\t<img alt=\"日本橋文化交流会の名刺ビジュアル\" class=\"wp-image-3764\" height=\"1440\" loading=\"eager\" src=\"/assets/1da62200e4fe54fc.webp\" width=\"1920\">\n\t\t\t</div>\n</div>\n\t<div class=\"vp-portfolio__item-overlay\">\n\t\t\t<span\t\t class=\"vp-portfolio__item-meta\" \t>\n\t\t\t</span>\t</div>\n\t\t\t\t</figure>\n\t\t\t\t\t</div>\n\t\t\n</div>\n\t\t</div>\n\t\t\n</div>\n</div></div></div></div>\n\n<div class=\"wp-block-group alignfull snap-point has-foreground-background-color has-background is-layout-constrained wp-block-group-is-layout-constrained\">\n\n<div style=\"height:320px\" aria-hidden=\"true\" class=\"wp-block-spacer\"></div>\n\n<div class=\"wp-block-columns alignfull is-not-stacked-on-mobile has-tertiary-color has-text-color has-link-color wp-elements-28 is-layout-flex wp-container-core-columns-is-layout-3acb41b8 wp-block-columns-is-layout-flex\" style=\"padding-top:var(--wp--preset--spacing--50);padding-right:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--50);padding-left:var(--wp--preset--spacing--50)\"><div class=\"wp-block-column has-x-large-font-size is-layout-flow wp-block-column-is-layout-flow\" style=\"flex-basis:30%\"><h4 class=\"wp-block-heading has-x-large-font-size\" style=\"font-style:normal;font-weight:200;line-height:1.6\"><a href=\"/projects/\" data-type=\"page\" data-id=\"4414\">project↗</a></h4>\n\n<h4 class=\"wp-block-heading has-x-large-font-size\" style=\"font-style:normal;font-weight:200;line-height:1.6\"><a href=\"/about/\" data-type=\"page\" data-id=\"331\">about↗</a></h4>\n\n<h4 class=\"wp-block-heading has-x-large-font-size\" style=\"font-style:normal;font-weight:200;line-height:1.6\"><a href=\"/contact/\" data-type=\"page\" data-id=\"335\">contact↗</a></h4>\n\n<h4 class=\"wp-block-heading has-x-large-font-size\" style=\"font-style:normal;font-weight:200;line-height:1.6\"><a href=\"/journal/\" data-type=\"page\" data-id=\"4420\">journal↗</a></h4>\n\n<h4 class=\"wp-block-heading has-x-large-font-size\" style=\"font-style:normal;font-weight:200;line-height:1.6\">recruit↗</h4></div>\n\n<div class=\"wp-block-column is-layout-flow wp-block-column-is-layout-flow\" style=\"flex-basis:40.05%\"></div>\n\n<div class=\"wp-block-column is-vertically-aligned-bottom is-layout-flow wp-block-column-is-layout-flow\" style=\"flex-basis:30%\"><figure class=\"wp-block-image size-full is-resized wp-duotone-magenta-yellow\" style=\"margin-top:var(--wp--preset--spacing--30);margin-bottom:var(--wp--preset--spacing--30)\"><a href=\"https://www.instagram.com/shojijiii/\"><img width=\"600\" height=\"600\" src=\"/assets/73450b9ed695d1b5.webp\" alt class=\"wp-image-6150\" style=\"aspect-ratio:1;object-fit:cover;width:50px;height:auto\"></a></figure>\n\n<h4 class=\"wp-block-heading has-small-font-size\" style=\"font-style:normal;font-weight:100;line-height:1.6\">株式会社ATTRACTA<br>103-0007<br>東京都中央区東日本橋2-4-4-B1F</h4></div></div>\n\n<div style=\"height:200px\" aria-hidden=\"true\" class=\"wp-block-spacer\"></div>\n\n<h3 class=\"wp-block-heading has-text-align-center has-text-color has-link-color has-system-font-font-family wp-elements-29\" style=\"color:#bdbdbd;font-size:clamp(14.642px, 0.915rem + ((1vw - 3.2px) * 1.082), 22px);font-style:normal;font-weight:300\">©ΛTTRΛCTΛ inc.</h3>\n\n<div style=\"height:20px\" aria-hidden=\"true\" class=\"wp-block-spacer\"></div></div></div><div class=\"wp-block-cover aligncenter is-light has-custom-content-position is-position-top-center has-medium-font-size rbc-is-hidden-on-wide rbc-is-hidden-on-desktop rbc-is-hidden-on-tablet\" style=\"margin-top:0;margin-bottom:0;padding-right:0;padding-left:0;min-height:100vh;aspect-ratio:unset;\"><video class=\"wp-block-cover__video-background intrinsic-ignore\" autoplay muted loop playsinline src=\"/assets/fbfbb9d00ecabddf.mp4\" data-object-fit=\"cover\"></video><span aria-hidden=\"true\" class=\"wp-block-cover__background has-secondary-background-color has-background-dim-20 has-background-dim\"></span><div class=\"wp-block-cover__inner-container is-layout-flow wp-container-core-cover-is-layout-d59c757a wp-block-cover-is-layout-flow\"><div style=\"height:580px\" aria-hidden=\"true\" class=\"wp-block-spacer\"></div>\n\n<div class=\"wp-block-group is-layout-flow wp-block-group-is-layout-flow\" style=\"margin-top:0\"><figure class=\"wp-block-image size-full ZOOM-IN wp-duotone-000097-ff6900-11\" data-aos=\"slide-left\" data-aos-duration=\"1000\" data-aos-once=\"true\" data-aos-anchor-placement=\"bottom-bottom\"><img width=\"3543\" height=\"768\" src=\"/assets/ecaa8596b62971a4.png\" alt=\"ATTRACTA inc（株式会社ATTRACTA）はデザインを基軸に、より良い空間、豊かな生活を創出します。\n中央区日本橋\" class=\"wp-image-1134\"></figure>\n\n<hr class=\"wp-block-separator has-text-color has-alpha-channel-opacity has-background is-style-wide\" style=\"background-color:#ff9e58;color:#ff9e58\" data-aos=\"slide-up\" data-aos-once=\"true\">\n\n<figure class=\"wp-block-image size-full opacity wp-duotone-1900d8-rgb2551050-12\" data-aos=\"slide-left\" data-aos-delay=\"50\" data-aos-duration=\"1000\" data-aos-once=\"true\" data-aos-anchor-placement=\"bottom-bottom\"><a href=\"/project/\"><img width=\"3543\" height=\"768\" src=\"/assets/3a689c28710daa50.png\" alt=\"建築やインテリアのプロジェクトについて\" class=\"wp-image-1184\"></a></figure>\n\n<hr class=\"wp-block-separator has-text-color has-alpha-channel-opacity has-background is-style-wide\" style=\"background-color:#ff9e58;color:#ff9e58\" data-aos=\"slide-up\" data-aos-once=\"true\">\n\n<figure class=\"wp-block-image size-full opacity wp-duotone-1900d8-rgb2551050-13\" data-aos=\"slide-left\" data-aos-delay=\"100\" data-aos-duration=\"1000\" data-aos-once=\"true\" data-aos-anchor-placement=\"bottom-bottom\"><a href=\"/about/\"><img width=\"3543\" height=\"768\" src=\"/assets/52a819b3cd860257.png\" alt=\"ATTRACTAについて｜代表の荘司紘について｜東京都中央区のデザインスタジオ\" class=\"wp-image-1185\"></a></figure>\n\n<hr class=\"wp-block-separator has-text-color has-alpha-channel-opacity has-background is-style-wide\" style=\"background-color:#ff9e58;color:#ff9e58\" data-aos=\"slide-up\" data-aos-once=\"true\">\n\n<figure class=\"wp-block-image size-full moving-plane has-custom-css wp-duotone-rgb2551050-rgb2551050-14\" data-aos=\"slide-left\" data-aos-delay=\"150\" data-aos-duration=\"1000\" data-aos-once=\"true\" data-aos-anchor-placement=\"bottom-bottom\"><a href=\"/contact/\"><img width=\"3543\" height=\"768\" src=\"/assets/bb44cf69301e851b.png\" alt=\"問い合わせ｜東京都中央区のデザインスタジオ\" class=\"wp-image-1186\"></a></figure>\n\n<hr class=\"wp-block-separator has-text-color has-alpha-channel-opacity has-background is-style-wide\" style=\"background-color:#ff9e58;color:#ff9e58\" data-aos=\"slide-up\" data-aos-once=\"true\">\n\n<figure class=\"wp-block-image size-full wp-duotone-ff6900-ff4747-15\" data-aos=\"slide-left\" data-aos-delay=\"200\" data-aos-duration=\"1000\" data-aos-once=\"true\" data-aos-anchor-placement=\"bottom-bottom\"><a href=\"/journal/\"><img width=\"2560\" height=\"555\" src=\"/assets/7def57835c62b511.png\" alt class=\"wp-image-4843\"></a></figure>\n\n<hr class=\"wp-block-separator has-text-color has-alpha-channel-opacity has-background is-style-wide\" style=\"background-color:#ff9e58;color:#ff9e58\" data-aos=\"slide-up\" data-aos-once=\"true\"></div>\n\n<h3 class=\"wp-block-heading has-text-align-center has-text-color has-link-color has-system-font-font-family wp-elements-30\" style=\"color:#bdbdbd;font-size:clamp(14.642px, 0.915rem + ((1vw - 3.2px) * 1.082), 22px);font-style:normal;font-weight:300\">©ΛTTRΛCTΛ inc.</h3>\n\n<h4 class=\"wp-block-heading has-text-align-center has-text-color has-link-color wp-elements-31\" style=\"color:#bdbdbd;font-size:11px\">中央区日本橋のデザイン事務所</h4></div></div><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 0 0\" width=\"0\" height=\"0\" focusable=\"false\" role=\"none\" style=\"visibility: hidden; position: absolute; left: -9999px; overflow: hidden;\" ><defs><filter id=\"wp-duotone-000097-rgb255610-2\"><feColorMatrix color-interpolation-filters=\"sRGB\" type=\"matrix\" values=\" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 \" ></feColorMatrix><feComponentTransfer color-interpolation-filters=\"sRGB\" ><feFuncR type=\"table\" tableValues=\"0 1\" ></feFuncR><feFuncG type=\"table\" tableValues=\"0 0.23921568627451\" ></feFuncG><feFuncB type=\"table\" tableValues=\"0.5921568627451 0\" ></feFuncB><feFuncA type=\"table\" tableValues=\"1 1\" ></feFuncA></feComponentTransfer><feComposite in2=\"SourceGraphic\" operator=\"in\" ></feComposite></filter></defs></svg><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 0 0\" width=\"0\" height=\"0\" focusable=\"false\" role=\"none\" style=\"visibility: hidden; position: absolute; left: -9999px; overflow: hidden;\" ><defs><filter id=\"wp-duotone-magenta-yellow\"><feColorMatrix color-interpolation-filters=\"sRGB\" type=\"matrix\" values=\" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 \" ></feColorMatrix><feComponentTransfer color-interpolation-filters=\"sRGB\" ><feFuncR type=\"table\" tableValues=\"0.78039215686275 1\" ></feFuncR><feFuncG type=\"table\" tableValues=\"0 0.94901960784314\" ></feFuncG><feFuncB type=\"table\" tableValues=\"0.35294117647059 0.47058823529412\" ></feFuncB><feFuncA type=\"table\" tableValues=\"1 1\" ></feFuncA></feComponentTransfer><feComposite in2=\"SourceGraphic\" operator=\"in\" ></feComposite></filter></defs></svg><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 0 0\" width=\"0\" height=\"0\" focusable=\"false\" role=\"none\" style=\"visibility: hidden; position: absolute; left: -9999px; overflow: hidden;\" ><defs><filter id=\"wp-duotone-000097-ff6900-11\"><feColorMatrix color-interpolation-filters=\"sRGB\" type=\"matrix\" values=\" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 \" ></feColorMatrix><feComponentTransfer color-interpolation-filters=\"sRGB\" ><feFuncR type=\"table\" tableValues=\"0 1\" ></feFuncR><feFuncG type=\"table\" tableValues=\"0 0.41176470588235\" ></feFuncG><feFuncB type=\"table\" tableValues=\"0.5921568627451 0\" ></feFuncB><feFuncA type=\"table\" tableValues=\"1 1\" ></feFuncA></feComponentTransfer><feComposite in2=\"SourceGraphic\" operator=\"in\" ></feComposite></filter></defs></svg><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 0 0\" width=\"0\" height=\"0\" focusable=\"false\" role=\"none\" style=\"visibility: hidden; position: absolute; left: -9999px; overflow: hidden;\" ><defs><filter id=\"wp-duotone-1900d8-rgb2551050-12\"><feColorMatrix color-interpolation-filters=\"sRGB\" type=\"matrix\" values=\" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 \" ></feColorMatrix><feComponentTransfer color-interpolation-filters=\"sRGB\" ><feFuncR type=\"table\" tableValues=\"0.098039215686275 1\" ></feFuncR><feFuncG type=\"table\" tableValues=\"0 0.41176470588235\" ></feFuncG><feFuncB type=\"table\" tableValues=\"0.84705882352941 0\" ></feFuncB><feFuncA type=\"table\" tableValues=\"1 1\" ></feFuncA></feComponentTransfer><feComposite in2=\"SourceGraphic\" operator=\"in\" ></feComposite></filter></defs></svg><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 0 0\" width=\"0\" height=\"0\" focusable=\"false\" role=\"none\" style=\"visibility: hidden; position: absolute; left: -9999px; overflow: hidden;\" ><defs><filter id=\"wp-duotone-1900d8-rgb2551050-13\"><feColorMatrix color-interpolation-filters=\"sRGB\" type=\"matrix\" values=\" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 \" ></feColorMatrix><feComponentTransfer color-interpolation-filters=\"sRGB\" ><feFuncR type=\"table\" tableValues=\"0.098039215686275 1\" ></feFuncR><feFuncG type=\"table\" tableValues=\"0 0.41176470588235\" ></feFuncG><feFuncB type=\"table\" tableValues=\"0.84705882352941 0\" ></feFuncB><feFuncA type=\"table\" tableValues=\"1 1\" ></feFuncA></feComponentTransfer><feComposite in2=\"SourceGraphic\" operator=\"in\" ></feComposite></filter></defs></svg><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 0 0\" width=\"0\" height=\"0\" focusable=\"false\" role=\"none\" style=\"visibility: hidden; position: absolute; left: -9999px; overflow: hidden;\" ><defs><filter id=\"wp-duotone-rgb2551050-rgb2551050-14\"><feColorMatrix color-interpolation-filters=\"sRGB\" type=\"matrix\" values=\" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 \" ></feColorMatrix><feComponentTransfer color-interpolation-filters=\"sRGB\" ><feFuncR type=\"table\" tableValues=\"1 1\" ></feFuncR><feFuncG type=\"table\" tableValues=\"0.41176470588235 0.41176470588235\" ></feFuncG><feFuncB type=\"table\" tableValues=\"0 0\" ></feFuncB><feFuncA type=\"table\" tableValues=\"1 1\" ></feFuncA></feComponentTransfer><feComposite in2=\"SourceGraphic\" operator=\"in\" ></feComposite></filter></defs></svg><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 0 0\" width=\"0\" height=\"0\" focusable=\"false\" role=\"none\" style=\"visibility: hidden; position: absolute; left: -9999px; overflow: hidden;\" ><defs><filter id=\"wp-duotone-ff6900-ff4747-15\"><feColorMatrix color-interpolation-filters=\"sRGB\" type=\"matrix\" values=\" .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 .299 .587 .114 0 0 \" ></feColorMatrix><feComponentTransfer color-interpolation-filters=\"sRGB\" ><feFuncR type=\"table\" tableValues=\"1 1\" ></feFuncR><feFuncG type=\"table\" tableValues=\"0.41176470588235 0.27843137254902\" ></feFuncG><feFuncB type=\"table\" tableValues=\"0 0.27843137254902\" ></feFuncB><feFuncA type=\"table\" tableValues=\"1 1\" ></feFuncA></feComponentTransfer><feComposite in2=\"SourceGraphic\" operator=\"in\" ></feComposite></filter></defs></svg>",
+  "media": [
+    {
+      "src": "/assets/36bc4d0a6f9e9215.webp",
+      "alt": "軽井沢のRC造2階建の新築別荘。脱衣所の洗面を横から見ている。大判の石を使用し一体感のある空間である",
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "src": "/assets/df8039149d275796.jpg",
+      "alt": "軽井沢の別荘でダイニングからリビングを見る",
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "src": "/assets/5b09c5a58d8612dc.webp",
+      "alt": "",
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "src": "/assets/efb2fb2c848fbd25.webp",
+      "alt": "軽井沢のRC造2階建の新築別荘のリビングソファ",
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "src": "/assets/a1c5ddf62fe31966.webp",
+      "alt": "森の中の傾斜地に建つ別荘は海が見える",
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "src": "/assets/db55d81ae6f42953.webp",
+      "alt": "軽井沢のRC造2階建の新築別荘のダイニング空間はCASSINAのテーブルがある",
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "src": "/assets/13581d1076278b35.webp",
+      "alt": "創業500年を超える老舗版元のエントランスのショーケース兼ミュージアムのデザイン。版と扇子の制作工程を展示台・空間に落とし込んだ。",
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "src": "/assets/a09b823a5292ed9d.webp",
+      "alt": "",
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "src": "/assets/d8e5bf0b0785f6f9.webp",
+      "alt": "",
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "src": "/assets/0a11ad3ea5cbc348.webp",
+      "alt": "長野県軽井沢に建つ別荘・保養所の内観",
+      "width": 1920,
+      "height": 2560
+    },
+    {
+      "src": "/assets/94327cb59e77f7b5.jpg",
+      "alt": "軽井沢の別荘の寝室のデスク",
+      "width": 1920,
+      "height": 2880
+    },
+    {
+      "src": "/assets/9502d7a602eb950b.webp",
+      "alt": "森の中の傾斜地に建つ別荘は海が見える",
+      "width": 1920,
+      "height": 1920
+    },
+    {
+      "src": "/assets/54c6e0a1d886ab4f.webp",
+      "alt": "軽井沢のRC造2階建の新築別荘の外観は、１F部分が黒いタイルで２Fは白いタイル。切替わりがはっきりして２Fが浮いているように見える",
+      "width": 1920,
+      "height": 2880
+    },
+    {
+      "src": "/assets/a311c62d44f93025.webp",
+      "alt": "軽井沢のRC造2階建の新築別荘のリビング空間は壁面テレビと間接照明が映える。間接照明で高級感を演出",
+      "width": 1920,
+      "height": 1280
+    },
+    {
+      "src": "/assets/8b0b5728548a7f45.webp",
+      "alt": "",
+      "width": 1920,
+      "height": 2880
+    },
+    {
+      "src": "/assets/1c53a0ac8f1cd134.webp",
+      "alt": "",
+      "width": 1920,
+      "height": 1280
+    },
+    {
+      "src": "/assets/cadc0eac9e3d4866.jpg",
+      "alt": "軽井沢のRC造2階建の新築別荘のダイニング空間はCASSINAのテーブルがあり、奥にはキッチンが見える",
+      "width": 1920,
+      "height": 1280
+    },
+    {
+      "src": "/assets/44991e0cd4bfffd2.webp",
+      "alt": "長野県軽井沢に建つ別荘・保養所の内観",
+      "width": 1920,
+      "height": 2560
+    },
+    {
+      "src": "/assets/47b9629593017ec3.webp",
+      "alt": "軽井沢のRC造2階建の新築別荘のリビングソファ",
+      "width": 1920,
+      "height": 1280
+    },
+    {
+      "src": "/assets/c3a2062846d23126.webp",
+      "alt": "軽井沢のRC造2階建の新築別荘。特注家具のフロアリビングソファの寄りの見え。クッションはレザーと座クッションを採用",
+      "width": 1920,
+      "height": 1280
+    },
+    {
+      "src": "/assets/e6f1758e548e0bec.webp",
+      "alt": "軽井沢のRC造2階建の新築別荘のリビング空間は壁面テレビと間接照明が映える",
+      "width": 1920,
+      "height": 1280
+    },
+    {
+      "src": "/assets/283c437a8f4c6981.webp",
+      "alt": "軽井沢のRC造2階建の新築別荘のダイニング空間はCASSINAのテーブルがある",
+      "width": 1920,
+      "height": 1280
+    },
+    {
+      "src": "/assets/abe9fdb08ce5bdef.webp",
+      "alt": "野方の住宅。柔らかな光が空間を満たす",
+      "width": 1920,
+      "height": 1440
+    },
+    {
+      "src": "/assets/d7470379e2dd5ee4.webp",
+      "alt": "野方の住宅は光がきれい",
+      "width": 1920,
+      "height": 1440
+    },
+    {
+      "src": "/assets/8e546ba31485edb7.webp",
+      "alt": "文京区西片の戸建て住宅のフルリノベーション。洗面",
+      "width": 1920,
+      "height": 3419
+    },
+    {
+      "src": "/assets/02fa6a95169b57c8.webp",
+      "alt": "文京区西片の戸建て住宅のフルリノベーション。リビング空間",
+      "width": 1920,
+      "height": 1440
+    },
+    {
+      "src": "/assets/5388e8e0fac85fd1.webp",
+      "alt": "文京区西片の戸建て住宅のフルリノベーション。寝室収納",
+      "width": 1920,
+      "height": 1440
+    },
+    {
+      "src": "/assets/e0037911edeac324.webp",
+      "alt": "",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "src": "/assets/ad1fc85c42fcd6ed.webp",
+      "alt": "",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "src": "/assets/a4f3bc02fb073855.webp",
+      "alt": "仕上げを検討しています",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "src": "/assets/28a8a9a069e516ff.webp",
+      "alt": "透明から、反射するミラー仕上げがグラデーションで変化している仕上げ",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "src": "/assets/fa2d765d9a56e8ad.webp",
+      "alt": "",
+      "width": 1920,
+      "height": 1440
+    },
+    {
+      "src": "/assets/fd9d5ffd7ead43b9.webp",
+      "alt": "LOGO 日本橋文化交流会のロゴデザイン",
+      "width": 1299,
+      "height": 709
+    },
+    {
+      "src": "/assets/8661df9d82a9c681.webp",
+      "alt": "",
+      "width": 1920,
+      "height": 1440
+    },
+    {
+      "src": "/assets/1da62200e4fe54fc.webp",
+      "alt": "日本橋文化交流会の名刺ビジュアル",
+      "width": 1920,
+      "height": 1440
+    },
+    {
+      "src": "/assets/73450b9ed695d1b5.webp",
+      "alt": "",
+      "width": 600,
+      "height": 600
+    },
+    {
+      "src": "/assets/ecaa8596b62971a4.png",
+      "alt": "ATTRACTA inc（株式会社ATTRACTA）はデザインを基軸に、より良い空間、豊かな生活を創出します。\n中央区日本橋",
+      "width": 3543,
+      "height": 768
+    },
+    {
+      "src": "/assets/3a689c28710daa50.png",
+      "alt": "建築やインテリアのプロジェクトについて",
+      "width": 3543,
+      "height": 768
+    },
+    {
+      "src": "/assets/52a819b3cd860257.png",
+      "alt": "ATTRACTAについて｜代表の荘司紘について｜東京都中央区のデザインスタジオ",
+      "width": 3543,
+      "height": 768
+    },
+    {
+      "src": "/assets/bb44cf69301e851b.png",
+      "alt": "問い合わせ｜東京都中央区のデザインスタジオ",
+      "width": 3543,
+      "height": 768
+    },
+    {
+      "src": "/assets/7def57835c62b511.png",
+      "alt": "",
+      "width": 2560,
+      "height": 555
+    }
+  ],
+  "archiveItems": [
+    {
+      "title": "",
+      "categories": [],
+      "cover": "/assets/0a11ad3ea5cbc348.webp"
+    },
+    {
+      "title": "",
+      "categories": [],
+      "cover": "/assets/94327cb59e77f7b5.jpg"
+    },
+    {
+      "title": "",
+      "categories": [],
+      "cover": "/assets/9502d7a602eb950b.webp"
+    },
+    {
+      "title": "",
+      "categories": [],
+      "cover": "/assets/54c6e0a1d886ab4f.webp"
+    },
+    {
+      "title": "",
+      "categories": [],
+      "cover": "/assets/a311c62d44f93025.webp"
+    },
+    {
+      "title": "",
+      "categories": [],
+      "cover": "/assets/8b0b5728548a7f45.webp"
+    },
+    {
+      "title": "",
+      "categories": [],
+      "cover": "/assets/1c53a0ac8f1cd134.webp"
+    },
+    {
+      "title": "",
+      "categories": [],
+      "cover": "/assets/cadc0eac9e3d4866.jpg"
+    },
+    {
+      "title": "",
+      "categories": [],
+      "cover": "/assets/44991e0cd4bfffd2.webp"
+    },
+    {
+      "title": "",
+      "categories": [],
+      "cover": "/assets/47b9629593017ec3.webp"
+    },
+    {
+      "title": "",
+      "categories": [],
+      "cover": "/assets/c3a2062846d23126.webp"
+    },
+    {
+      "title": "",
+      "categories": [],
+      "cover": "/assets/e6f1758e548e0bec.webp"
+    },
+    {
+      "title": "",
+      "categories": [],
+      "cover": "/assets/283c437a8f4c6981.webp"
+    },
+    {
+      "title": "",
+      "categories": [],
+      "cover": "/assets/abe9fdb08ce5bdef.webp"
+    },
+    {
+      "title": "",
+      "categories": [],
+      "cover": "/assets/d7470379e2dd5ee4.webp"
+    },
+    {
+      "title": "",
+      "categories": [],
+      "cover": "/assets/8e546ba31485edb7.webp"
+    },
+    {
+      "title": "",
+      "categories": [],
+      "cover": "/assets/02fa6a95169b57c8.webp"
+    },
+    {
+      "title": "",
+      "categories": [],
+      "cover": "/assets/5388e8e0fac85fd1.webp"
+    },
+    {
+      "title": "",
+      "categories": [],
+      "cover": "/assets/e0037911edeac324.webp"
+    },
+    {
+      "title": "",
+      "categories": [],
+      "cover": "/assets/ad1fc85c42fcd6ed.webp"
+    },
+    {
+      "title": "",
+      "categories": [],
+      "cover": "/assets/a4f3bc02fb073855.webp"
+    },
+    {
+      "title": "",
+      "categories": [],
+      "cover": "/assets/28a8a9a069e516ff.webp"
+    },
+    {
+      "title": "",
+      "categories": [],
+      "cover": "/assets/fa2d765d9a56e8ad.webp"
+    },
+    {
+      "title": "",
+      "categories": [],
+      "cover": "/assets/fd9d5ffd7ead43b9.webp"
+    },
+    {
+      "title": "",
+      "categories": [],
+      "cover": "/assets/8661df9d82a9c681.webp"
+    },
+    {
+      "title": "",
+      "categories": [],
+      "cover": "/assets/1da62200e4fe54fc.webp"
+    }
+  ]
+}

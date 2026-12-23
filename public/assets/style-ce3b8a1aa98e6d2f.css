@@ -1,0 +1,14 @@
+
+.vp-id-ZTgByt .vp-portfolio__item-wrap .vp-portfolio__item-img-wrap::before {
+  padding-top: 133.33333333333%;
+}
+.vp-id-ZTgByt .vp-portfolio__items {
+  --vp-items__gap: 15px;
+  --vp-items__gap-vertical: 15px;
+}
+.vp-id-ZTgByt .vp-portfolio__items-style-default {
+  --vp-items-style-default--caption-links__color: #000000;
+  --vp-items-style-default--caption-links-hover__color: #ff6900;
+}
+
+/*# sourceURL=vp-dynamic-styles-ZTgByt-inline-css */

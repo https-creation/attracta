@@ -1,0 +1,10 @@
+
+.vp-id-BivRW .vp-portfolio__items {
+  --vp-items__gap: 15px;
+}
+.vp-id-BivRW .vp-portfolio__items-style-fade {
+  --vp-items-style-fade--overlay__background: #f0f0f080;
+  --vp-items-style-fade--overlay__color: #ff6a00;
+}
+
+/*# sourceURL=vp-dynamic-styles-BivRW-inline-css */

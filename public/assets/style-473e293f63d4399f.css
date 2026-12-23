@@ -1,0 +1,10 @@
+
+.vp-id-lYFVW .vp-portfolio__items {
+  --vp-items__gap: 10px;
+  --vp-items__gap-vertical: 10px;
+}
+.vp-id-lYFVW .vp-portfolio__items-style-default {
+  --vp-items-style-default--overlay__background: #ffffff00;
+}
+
+/*# sourceURL=vp-dynamic-styles-lYFVW-inline-css */

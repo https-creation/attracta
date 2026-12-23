@@ -1,0 +1,19 @@
+---
+import {getCollection} from 'astro:content';
+import Layout from '../layouts/Site.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import redirects from '../data/redirects.json';
+export async function getStaticPaths(){
+ const entries=(await Promise.all([getCollection('pages'),getCollection('projects'),getCollection('journal')])).flat();
+ const routes=entries.filter(e=>e.data.status==='published').map(e=>({params:{path:e.data.path.replace(/^\/|\/$/g,'')||undefined},props:{page:e.data,redirect:null as string|null}}));
+ return [...routes,...Object.entries(redirects).map(([from,to])=>({params:{path:from.replace(/^\/|\/$/g,'')},props:{page:null,redirect:to}}))];
+}
+const {page,redirect}=Astro.props;
+const parts=page?.legacyHtml.split(/(<attracta-header><\/attracta-header>|<attracta-footer><\/attracta-footer>)/)||[];
+---
+{redirect ? <html lang="ja"><head><meta charset="utf-8"/><meta name="robots" content="noindex,nofollow"/><meta http-equiv="refresh" content={`0;url=${redirect}`}/><link rel="canonical" href={`https://attracta.co.jp${redirect}`}/><title>Redirect | ATTRACTA</title></head><body><a href={redirect}>移動先のページへ</a></body></html> : page && <Layout page={page}>
+ <div class="wp-site-blocks">
+ {parts.map(part=>part.startsWith('<attracta-header>')?<Header/>:part.startsWith('<attracta-footer>')?<Footer/>:<Fragment set:html={part}/>)}
+ </div>
+</Layout>}

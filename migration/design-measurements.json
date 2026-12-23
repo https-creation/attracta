@@ -1,0 +1,2081 @@
+{
+  "projects-1440": {
+    "body": {
+      "font": "\"Open Sauce Sans\"",
+      "size": "27.2px",
+      "lineHeight": "40.8px"
+    },
+    "headings": [
+      {
+        "text": "PROJECT",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "20px",
+          "lineHeight": "22.5px"
+        }
+      },
+      {
+        "text": "\n\t\t\n\tToufa shop",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "15px",
+          "lineHeight": "15px"
+        }
+      },
+      {
+        "text": "\n\t\t\n\tMW AI robotics SR",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "15px",
+          "lineHeight": "15px"
+        }
+      },
+      {
+        "text": "\n\t\t\n\ti villa / karuizawa［軽井沢の別荘］",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "15px",
+          "lineHeight": "15px"
+        }
+      },
+      {
+        "text": "\n\t\t\n\t向斜のゲストハウス/syncline",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "15px",
+          "lineHeight": "15px"
+        }
+      },
+      {
+        "text": "\n\t\t\n\t西片の住宅｜リノベーション",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "15px",
+          "lineHeight": "15px"
+        }
+      },
+      {
+        "text": "\n\t\t\n\tBLESS/not a hotel competition",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "15px",
+          "lineHeight": "15px"
+        }
+      },
+      {
+        "text": "\n\t\t\n\tk villa / 八ヶ岳を望む小海町の別荘",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "15px",
+          "lineHeight": "15px"
+        }
+      },
+      {
+        "text": "\n\t\t\n\tu house",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "15px",
+          "lineHeight": "15px"
+        }
+      },
+      {
+        "text": "\n\t\t\n\tI社BCP策定及びオフィスデザイン",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "15px",
+          "lineHeight": "15px"
+        }
+      }
+    ],
+    "portfolios": [
+      {
+        "layout": "justified",
+        "items": [
+          {
+            "box": {
+              "x": 24,
+              "y": 320.75,
+              "width": 590.140625,
+              "height": 670.140625,
+              "top": 320.75,
+              "right": 614.140625,
+              "bottom": 990.890625,
+              "left": 24
+            },
+            "img": {
+              "x": 24,
+              "y": 320.75,
+              "width": 590.140625,
+              "height": 590.140625,
+              "top": 320.75,
+              "right": 614.140625,
+              "bottom": 910.890625,
+              "left": 24
+            }
+          },
+          {
+            "box": {
+              "x": 629.1428833007812,
+              "y": 320.75,
+              "width": 786.8436889648438,
+              "height": 670.125,
+              "top": 320.75,
+              "right": 1415.986572265625,
+              "bottom": 990.875,
+              "left": 629.1428833007812
+            },
+            "img": {
+              "x": 629.1428833007812,
+              "y": 320.75,
+              "width": 786.8436889648438,
+              "height": 590.125,
+              "top": 320.75,
+              "right": 1415.986572265625,
+              "bottom": 910.875,
+              "left": 629.1428833007812
+            }
+          },
+          {
+            "box": {
+              "x": 24,
+              "y": 1022.890625,
+              "width": 826.1875,
+              "height": 631.046875,
+              "top": 1022.890625,
+              "right": 850.1875,
+              "bottom": 1653.9375,
+              "left": 24
+            },
+            "img": {
+              "x": 24,
+              "y": 1022.890625,
+              "width": 826.1875,
+              "height": 551.046875,
+              "top": 1022.890625,
+              "right": 850.1875,
+              "bottom": 1573.9375,
+              "left": 24
+            }
+          },
+          {
+            "box": {
+              "x": 865.2000122070312,
+              "y": 1022.890625,
+              "width": 550.7968139648438,
+              "height": 630.796875,
+              "top": 1022.890625,
+              "right": 1415.996826171875,
+              "bottom": 1653.6875,
+              "left": 865.2000122070312
+            },
+            "img": {
+              "x": 865.2000122070312,
+              "y": 1022.890625,
+              "width": 550.7968139648438,
+              "height": 550.796875,
+              "top": 1022.890625,
+              "right": 1415.996826171875,
+              "bottom": 1573.6875,
+              "left": 865.2000122070312
+            }
+          },
+          {
+            "box": {
+              "x": 24,
+              "y": 1685.6875,
+              "width": 454,
+              "height": 534,
+              "top": 1685.6875,
+              "right": 478,
+              "bottom": 2219.6875,
+              "left": 24
+            },
+            "img": {
+              "x": 24,
+              "y": 1685.6875,
+              "width": 454,
+              "height": 454,
+              "top": 1685.6875,
+              "right": 478,
+              "bottom": 2139.6875,
+              "left": 24
+            }
+          }
+        ]
+      }
+    ],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 170.25,
+      "top": 0,
+      "right": 1440,
+      "bottom": 170.25,
+      "left": 0
+    }
+  },
+  "journal-1440": {
+    "body": {
+      "font": "\"Open Sauce Sans\"",
+      "size": "27.2px",
+      "lineHeight": "40.8px"
+    },
+    "headings": [
+      {
+        "text": "JOURNAL",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "20px",
+          "lineHeight": "22.5px"
+        }
+      },
+      {
+        "text": "PICK UP",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "16px",
+          "lineHeight": "18px"
+        }
+      },
+      {
+        "text": "お問い合わせ",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "32px",
+          "lineHeight": "36px"
+        }
+      }
+    ],
+    "portfolios": [
+      {
+        "layout": "slider",
+        "items": [
+          {
+            "box": {
+              "x": 24,
+              "y": 358.8125,
+              "width": 454,
+              "height": 480.90625,
+              "top": 358.8125,
+              "right": 478,
+              "bottom": 839.71875,
+              "left": 24
+            },
+            "img": {
+              "x": 24,
+              "y": 358.8125,
+              "width": 454,
+              "height": 363.21875,
+              "top": 358.8125,
+              "right": 478,
+              "bottom": 722.03125,
+              "left": 24
+            }
+          },
+          {
+            "box": {
+              "x": 493,
+              "y": 358.8125,
+              "width": 454,
+              "height": 480.90625,
+              "top": 358.8125,
+              "right": 947,
+              "bottom": 839.71875,
+              "left": 493
+            },
+            "img": {
+              "x": 493,
+              "y": 358.8125,
+              "width": 454,
+              "height": 363.21875,
+              "top": 358.8125,
+              "right": 947,
+              "bottom": 722.03125,
+              "left": 493
+            }
+          }
+        ]
+      },
+      {
+        "layout": "grid",
+        "items": [
+          {
+            "box": {
+              "x": 24,
+              "y": 1088.109375,
+              "width": 266.390625,
+              "height": 493.46875,
+              "top": 1088.109375,
+              "right": 290.390625,
+              "bottom": 1581.578125,
+              "left": 24
+            },
+            "img": {
+              "x": 24,
+              "y": 1088.109375,
+              "width": 266.390625,
+              "height": 355.1875,
+              "top": 1088.109375,
+              "right": 290.390625,
+              "bottom": 1443.296875,
+              "left": 24
+            }
+          },
+          {
+            "box": {
+              "x": 305.390625,
+              "y": 1088.109375,
+              "width": 266.390625,
+              "height": 472.875,
+              "top": 1088.109375,
+              "right": 571.78125,
+              "bottom": 1560.984375,
+              "left": 305.390625
+            },
+            "img": {
+              "x": 305.390625,
+              "y": 1088.109375,
+              "width": 266.390625,
+              "height": 355.1875,
+              "top": 1088.109375,
+              "right": 571.78125,
+              "bottom": 1443.296875,
+              "left": 305.390625
+            }
+          },
+          {
+            "box": {
+              "x": 586.78125,
+              "y": 1088.109375,
+              "width": 266.390625,
+              "height": 472.875,
+              "top": 1088.109375,
+              "right": 853.171875,
+              "bottom": 1560.984375,
+              "left": 586.78125
+            },
+            "img": {
+              "x": 586.78125,
+              "y": 1088.109375,
+              "width": 266.390625,
+              "height": 355.1875,
+              "top": 1088.109375,
+              "right": 853.171875,
+              "bottom": 1443.296875,
+              "left": 586.78125
+            }
+          },
+          {
+            "box": {
+              "x": 868.171875,
+              "y": 1088.109375,
+              "width": 266.390625,
+              "height": 472.875,
+              "top": 1088.109375,
+              "right": 1134.5625,
+              "bottom": 1560.984375,
+              "left": 868.171875
+            },
+            "img": {
+              "x": 868.171875,
+              "y": 1088.109375,
+              "width": 266.390625,
+              "height": 355.1875,
+              "top": 1088.109375,
+              "right": 1134.5625,
+              "bottom": 1443.296875,
+              "left": 868.171875
+            }
+          },
+          {
+            "box": {
+              "x": 1149.5625,
+              "y": 1088.109375,
+              "width": 266.390625,
+              "height": 472.875,
+              "top": 1088.109375,
+              "right": 1415.953125,
+              "bottom": 1560.984375,
+              "left": 1149.5625
+            },
+            "img": {
+              "x": 1149.5625,
+              "y": 1088.109375,
+              "width": 266.390625,
+              "height": 355.1875,
+              "top": 1088.109375,
+              "right": 1415.953125,
+              "bottom": 1443.296875,
+              "left": 1149.5625
+            }
+          }
+        ]
+      }
+    ],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 170.25,
+      "top": 0,
+      "right": 1440,
+      "bottom": 170.25,
+      "left": 0
+    }
+  },
+  "about-1440": {
+    "body": {
+      "font": "\"Open Sauce Sans\"",
+      "size": "27.2px",
+      "lineHeight": "40.8px"
+    },
+    "headings": [
+      {
+        "text": "CONTACT",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "20px",
+          "lineHeight": "22.5px"
+        }
+      },
+      {
+        "text": "ΛTTRΛCTΛ is a design studio based in Tokyo/Nihonbashi.",
+        "css": {
+          "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen-Sans, Ubuntu, Cantarell, \"Helvetica Neue\", sans-serif",
+          "size": "20px",
+          "lineHeight": "22.5px"
+        }
+      },
+      {
+        "text": "We approach design with playfulness and a focus on creating things that draw people in. By bringing unexpected perspectives, wit, and warmth into function and beauty, we aim to create things that remain meaningful and loved over time. Our work moves across culture, philosophy, concepts, technology, and established styles, using new interpretations to uncover possibilities and create value. In collaboration with a wide range of clients, we identify the latent potential within each project and develop it through careful design into forms that are specific to the place, the business, and its context.We hope our work can make someone’s day a little more enjoyable. That idea continues to guide the way we approach design.",
+        "css": {
+          "font": "\"Zen Kaku Gothic New\"",
+          "size": "20px",
+          "lineHeight": "22.5px"
+        }
+      },
+      {
+        "text": "ΛTTRΛCTΛは、東京・日本橋を拠点とするデザインスタジオです。",
+        "css": {
+          "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen-Sans, Ubuntu, Cantarell, \"Helvetica Neue\", sans-serif",
+          "size": "17.6px",
+          "lineHeight": "19.8px"
+        }
+      },
+      {
+        "text": "「ΛTTRΛCTΛ」という名前は、「ATTRACT」に、遊び心の頭文字Aを足したものです。重ねて、ロゴのΛは、数学や科学において波長、変数があるなかの固有値を表し、対象が持つ固有の性質を捉え、異なる要素との関係を再構成するデザインの姿勢を示します。機能性や美しさの中に、少し意外な視点やユーモア、温かみを加えることで、長く愛されるものを目指し、文化 / 哲学 / 概念 / 技術 / 特定のスタイルに縛られず、新しい解釈によって可能性を見いだし、価値へとつなげていきます。さまざまなクライアントとの協業では、計画の中にある潜在的な価値を見いだし、丁寧なデザインによって、その場所や事業に固有のかたちへと展開していきます。 だれかの一日が、少し楽しくなるように。 そんな気持ちを込めて、デザインに向き合っています。",
+        "css": {
+          "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen-Sans, Ubuntu, Cantarell, \"Helvetica Neue\", sans-serif",
+          "size": "17.6px",
+          "lineHeight": "19.8px"
+        }
+      },
+      {
+        "text": "– WHAT WE DO",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "20px",
+          "lineHeight": "22.5px"
+        }
+      },
+      {
+        "text": "\n\tArchitecture",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "15px",
+          "lineHeight": "15px"
+        }
+      },
+      {
+        "text": "\n\tBusiness Design",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "15px",
+          "lineHeight": "15px"
+        }
+      },
+      {
+        "text": "\n\tProduct design",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "15px",
+          "lineHeight": "15px"
+        }
+      },
+      {
+        "text": "\n\tInterior",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "15px",
+          "lineHeight": "15px"
+        }
+      }
+    ],
+    "portfolios": [
+      {
+        "layout": "slider",
+        "items": [
+          {
+            "box": {
+              "x": -937.51708984375,
+              "y": 835.25,
+              "width": 361.328125,
+              "height": 289.0625,
+              "top": 835.25,
+              "right": -576.18896484375,
+              "bottom": 1124.3125,
+              "left": -937.51708984375
+            },
+            "img": {
+              "x": -937.51708984375,
+              "y": 835.25,
+              "width": 361.328125,
+              "height": 289.0625,
+              "top": 835.25,
+              "right": -576.18896484375,
+              "bottom": 1124.3125,
+              "left": -937.51708984375
+            }
+          },
+          {
+            "box": {
+              "x": -561.18896484375,
+              "y": 835.25,
+              "width": 361.328125,
+              "height": 289.0625,
+              "top": 835.25,
+              "right": -199.86083984375,
+              "bottom": 1124.3125,
+              "left": -561.18896484375
+            },
+            "img": {
+              "x": -561.18896484375,
+              "y": 835.25,
+              "width": 361.328125,
+              "height": 289.0625,
+              "top": 835.25,
+              "right": -199.86083984375,
+              "bottom": 1124.3125,
+              "left": -561.18896484375
+            }
+          },
+          {
+            "box": {
+              "x": -184.86083984375,
+              "y": 835.25,
+              "width": 361.328125,
+              "height": 289.0625,
+              "top": 835.25,
+              "right": 176.46728515625,
+              "bottom": 1124.3125,
+              "left": -184.86083984375
+            },
+            "img": {
+              "x": -184.86083984375,
+              "y": 835.25,
+              "width": 361.328125,
+              "height": 289.0625,
+              "top": 835.25,
+              "right": 176.46728515625,
+              "bottom": 1124.3125,
+              "left": -184.86083984375
+            }
+          },
+          {
+            "box": {
+              "x": 191.46728515625,
+              "y": 835.25,
+              "width": 361.328125,
+              "height": 289.0625,
+              "top": 835.25,
+              "right": 552.79541015625,
+              "bottom": 1124.3125,
+              "left": 191.46728515625
+            },
+            "img": {
+              "x": 191.46728515625,
+              "y": 835.25,
+              "width": 361.328125,
+              "height": 289.0625,
+              "top": 835.25,
+              "right": 552.79541015625,
+              "bottom": 1124.3125,
+              "left": 191.46728515625
+            }
+          },
+          {
+            "box": {
+              "x": 567.79541015625,
+              "y": 835.25,
+              "width": 361.328125,
+              "height": 289.0625,
+              "top": 835.25,
+              "right": 929.12353515625,
+              "bottom": 1124.3125,
+              "left": 567.79541015625
+            },
+            "img": {
+              "x": 567.79541015625,
+              "y": 835.25,
+              "width": 361.328125,
+              "height": 289.0625,
+              "top": 835.25,
+              "right": 929.12353515625,
+              "bottom": 1124.3125,
+              "left": 567.79541015625
+            }
+          }
+        ]
+      }
+    ],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 170.25,
+      "top": 0,
+      "right": 1440,
+      "bottom": 170.25,
+      "left": 0
+    }
+  },
+  "contact-1440": {
+    "body": {
+      "font": "\"Open Sauce Sans\"",
+      "size": "27.2px",
+      "lineHeight": "40.8px"
+    },
+    "headings": [
+      {
+        "text": "CONTACT",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "20px",
+          "lineHeight": "22.5px"
+        }
+      },
+      {
+        "text": "空間、プロダクト、ブランディングや文化事業まで、領域を横断しながら、構想段階から伴走します。構想段階でのご相談や、物件検討中の段階からでも対応可能ですので、新築・リノベーション・FFE・ブランド設計など、規模や状況問わずお気軽にご相談ください。以下のフォームよりご連絡ください。project, requests, and other inquiries, please contact us at the following address",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "20px",
+          "lineHeight": "22.5px"
+        }
+      },
+      {
+        "text": "Ｗe’re design studio.",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "16px",
+          "lineHeight": "18px"
+        }
+      },
+      {
+        "text": "Explore curiously.Think broadly. Make precisely.",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "16px",
+          "lineHeight": "18px"
+        }
+      }
+    ],
+    "portfolios": [],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1440,
+      "height": 170.25,
+      "top": 0,
+      "right": 1440,
+      "bottom": 170.25,
+      "left": 0
+    }
+  },
+  "projects-768": {
+    "body": {
+      "font": "\"Open Sauce Sans\"",
+      "size": "23.8829px",
+      "lineHeight": "35.8243px"
+    },
+    "headings": [
+      {
+        "text": "PROJECT",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "18.6342px",
+          "lineHeight": "20.9635px"
+        }
+      },
+      {
+        "text": "\n\t\t\n\tToufa shop",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "15px",
+          "lineHeight": "15px"
+        }
+      },
+      {
+        "text": "\n\t\t\n\tMW AI robotics SR",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "15px",
+          "lineHeight": "15px"
+        }
+      },
+      {
+        "text": "\n\t\t\n\ti villa / karuizawa［軽井沢の別荘］",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "15px",
+          "lineHeight": "15px"
+        }
+      },
+      {
+        "text": "\n\t\t\n\t向斜のゲストハウス/syncline",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "15px",
+          "lineHeight": "15px"
+        }
+      },
+      {
+        "text": "\n\t\t\n\t西片の住宅｜リノベーション",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "15px",
+          "lineHeight": "15px"
+        }
+      },
+      {
+        "text": "\n\t\t\n\tBLESS/not a hotel competition",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "15px",
+          "lineHeight": "15px"
+        }
+      },
+      {
+        "text": "\n\t\t\n\tk villa / 八ヶ岳を望む小海町の別荘",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "15px",
+          "lineHeight": "15px"
+        }
+      },
+      {
+        "text": "\n\t\t\n\tu house",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "15px",
+          "lineHeight": "15px"
+        }
+      },
+      {
+        "text": "\n\t\t\n\tI社BCP策定及びオフィスデザイン",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "15px",
+          "lineHeight": "15px"
+        }
+      }
+    ],
+    "portfolios": [
+      {
+        "layout": "justified",
+        "items": [
+          {
+            "box": {
+              "x": 24,
+              "y": 246.15625,
+              "width": 302.140625,
+              "height": 382.140625,
+              "top": 246.15625,
+              "right": 326.140625,
+              "bottom": 628.296875,
+              "left": 24
+            },
+            "img": {
+              "x": 24,
+              "y": 246.15625,
+              "width": 302.140625,
+              "height": 302.140625,
+              "top": 246.15625,
+              "right": 326.140625,
+              "bottom": 548.296875,
+              "left": 24
+            }
+          },
+          {
+            "box": {
+              "x": 341.1428527832031,
+              "y": 246.15625,
+              "width": 402.8437194824219,
+              "height": 382.125,
+              "top": 246.15625,
+              "right": 743.986572265625,
+              "bottom": 628.28125,
+              "left": 341.1428527832031
+            },
+            "img": {
+              "x": 341.1428527832031,
+              "y": 246.15625,
+              "width": 402.8437194824219,
+              "height": 302.125,
+              "top": 246.15625,
+              "right": 743.986572265625,
+              "bottom": 548.28125,
+              "left": 341.1428527832031
+            }
+          },
+          {
+            "box": {
+              "x": 24,
+              "y": 660.296875,
+              "width": 720,
+              "height": 560,
+              "top": 660.296875,
+              "right": 744,
+              "bottom": 1220.296875,
+              "left": 24
+            },
+            "img": {
+              "x": 24,
+              "y": 660.296875,
+              "width": 720,
+              "height": 480,
+              "top": 660.296875,
+              "right": 744,
+              "bottom": 1140.296875,
+              "left": 24
+            }
+          },
+          {
+            "box": {
+              "x": 24,
+              "y": 1252.296875,
+              "width": 352.5,
+              "height": 432.5,
+              "top": 1252.296875,
+              "right": 376.5,
+              "bottom": 1684.796875,
+              "left": 24
+            },
+            "img": {
+              "x": 24,
+              "y": 1252.296875,
+              "width": 352.5,
+              "height": 352.5,
+              "top": 1252.296875,
+              "right": 376.5,
+              "bottom": 1604.796875,
+              "left": 24
+            }
+          },
+          {
+            "box": {
+              "x": 391.5,
+              "y": 1252.296875,
+              "width": 352.5,
+              "height": 432.5,
+              "top": 1252.296875,
+              "right": 744,
+              "bottom": 1684.796875,
+              "left": 391.5
+            },
+            "img": {
+              "x": 391.5,
+              "y": 1252.296875,
+              "width": 352.5,
+              "height": 352.5,
+              "top": 1252.296875,
+              "right": 744,
+              "bottom": 1604.796875,
+              "left": 391.5
+            }
+          }
+        ]
+      }
+    ],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 768,
+      "height": 97.1875,
+      "top": 0,
+      "right": 768,
+      "bottom": 97.1875,
+      "left": 0
+    }
+  },
+  "journal-768": {
+    "body": {
+      "font": "\"Open Sauce Sans\"",
+      "size": "23.8829px",
+      "lineHeight": "35.8243px"
+    },
+    "headings": [
+      {
+        "text": "JOURNAL",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "18.6342px",
+          "lineHeight": "20.9635px"
+        }
+      },
+      {
+        "text": "PICK UP",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "14.9101px",
+          "lineHeight": "16.7738px"
+        }
+      },
+      {
+        "text": "お問い合わせ",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "29.8157px",
+          "lineHeight": "33.5426px"
+        }
+      }
+    ],
+    "portfolios": [
+      {
+        "layout": "slider",
+        "items": [
+          {
+            "box": {
+              "x": 24,
+              "y": 278.0625,
+              "width": 352.5,
+              "height": 399.71875,
+              "top": 278.0625,
+              "right": 376.5,
+              "bottom": 677.78125,
+              "left": 24
+            },
+            "img": {
+              "x": 24,
+              "y": 278.0625,
+              "width": 352.5,
+              "height": 282.03125,
+              "top": 278.0625,
+              "right": 376.5,
+              "bottom": 560.09375,
+              "left": 24
+            }
+          },
+          {
+            "box": {
+              "x": 391.5,
+              "y": 278.0625,
+              "width": 352.5,
+              "height": 399.71875,
+              "top": 278.0625,
+              "right": 744,
+              "bottom": 677.78125,
+              "left": 391.5
+            },
+            "img": {
+              "x": 391.5,
+              "y": 278.0625,
+              "width": 352.5,
+              "height": 282.03125,
+              "top": 278.0625,
+              "right": 744,
+              "bottom": 560.09375,
+              "left": 391.5
+            }
+          }
+        ]
+      },
+      {
+        "layout": "grid",
+        "items": [
+          {
+            "box": {
+              "x": 24,
+              "y": 819.546875,
+              "width": 352.5,
+              "height": 598.3125,
+              "top": 819.546875,
+              "right": 376.5,
+              "bottom": 1417.859375,
+              "left": 24
+            },
+            "img": {
+              "x": 24,
+              "y": 819.546875,
+              "width": 352.5,
+              "height": 470,
+              "top": 819.546875,
+              "right": 376.5,
+              "bottom": 1289.546875,
+              "left": 24
+            }
+          },
+          {
+            "box": {
+              "x": 391.5,
+              "y": 819.546875,
+              "width": 352.5,
+              "height": 587.6875,
+              "top": 819.546875,
+              "right": 744,
+              "bottom": 1407.234375,
+              "left": 391.5
+            },
+            "img": {
+              "x": 391.5,
+              "y": 819.546875,
+              "width": 352.5,
+              "height": 470,
+              "top": 819.546875,
+              "right": 744,
+              "bottom": 1289.546875,
+              "left": 391.5
+            }
+          },
+          {
+            "box": {
+              "x": 24,
+              "y": 1432.84375,
+              "width": 352.5,
+              "height": 587.6875,
+              "top": 1432.84375,
+              "right": 376.5,
+              "bottom": 2020.53125,
+              "left": 24
+            },
+            "img": {
+              "x": 24,
+              "y": 1432.84375,
+              "width": 352.5,
+              "height": 470,
+              "top": 1432.84375,
+              "right": 376.5,
+              "bottom": 1902.84375,
+              "left": 24
+            }
+          },
+          {
+            "box": {
+              "x": 391.5,
+              "y": 1432.84375,
+              "width": 352.5,
+              "height": 587.6875,
+              "top": 1432.84375,
+              "right": 744,
+              "bottom": 2020.53125,
+              "left": 391.5
+            },
+            "img": {
+              "x": 391.5,
+              "y": 1432.84375,
+              "width": 352.5,
+              "height": 470,
+              "top": 1432.84375,
+              "right": 744,
+              "bottom": 1902.84375,
+              "left": 391.5
+            }
+          },
+          {
+            "box": {
+              "x": 24,
+              "y": 2035.546875,
+              "width": 352.5,
+              "height": 587.6875,
+              "top": 2035.546875,
+              "right": 376.5,
+              "bottom": 2623.234375,
+              "left": 24
+            },
+            "img": {
+              "x": 24,
+              "y": 2035.546875,
+              "width": 352.5,
+              "height": 470,
+              "top": 2035.546875,
+              "right": 376.5,
+              "bottom": 2505.546875,
+              "left": 24
+            }
+          }
+        ]
+      }
+    ],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 768,
+      "height": 97.1875,
+      "top": 0,
+      "right": 768,
+      "bottom": 97.1875,
+      "left": 0
+    }
+  },
+  "about-768": {
+    "body": {
+      "font": "\"Open Sauce Sans\"",
+      "size": "23.8829px",
+      "lineHeight": "35.8243px"
+    },
+    "headings": [
+      {
+        "text": "CONTACT",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "18.6342px",
+          "lineHeight": "20.9635px"
+        }
+      },
+      {
+        "text": "ΛTTRΛCTΛ is a design studio based in Tokyo/Nihonbashi.",
+        "css": {
+          "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen-Sans, Ubuntu, Cantarell, \"Helvetica Neue\", sans-serif",
+          "size": "18.6342px",
+          "lineHeight": "20.9635px"
+        }
+      },
+      {
+        "text": "We approach design with playfulness and a focus on creating things that draw people in. By bringing unexpected perspectives, wit, and warmth into function and beauty, we aim to create things that remain meaningful and loved over time. Our work moves across culture, philosophy, concepts, technology, and established styles, using new interpretations to uncover possibilities and create value. In collaboration with a wide range of clients, we identify the latent potential within each project and develop it through careful design into forms that are specific to the place, the business, and its context.We hope our work can make someone’s day a little more enjoyable. That idea continues to guide the way we approach design.",
+        "css": {
+          "font": "\"Zen Kaku Gothic New\"",
+          "size": "18.6342px",
+          "lineHeight": "20.9635px"
+        }
+      },
+      {
+        "text": "ΛTTRΛCTΛは、東京・日本橋を拠点とするデザインスタジオです。",
+        "css": {
+          "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen-Sans, Ubuntu, Cantarell, \"Helvetica Neue\", sans-serif",
+          "size": "16.3699px",
+          "lineHeight": "18.4162px"
+        }
+      },
+      {
+        "text": "「ΛTTRΛCTΛ」という名前は、「ATTRACT」に、遊び心の頭文字Aを足したものです。重ねて、ロゴのΛは、数学や科学において波長、変数があるなかの固有値を表し、対象が持つ固有の性質を捉え、異なる要素との関係を再構成するデザインの姿勢を示します。機能性や美しさの中に、少し意外な視点やユーモア、温かみを加えることで、長く愛されるものを目指し、文化 / 哲学 / 概念 / 技術 / 特定のスタイルに縛られず、新しい解釈によって可能性を見いだし、価値へとつなげていきます。さまざまなクライアントとの協業では、計画の中にある潜在的な価値を見いだし、丁寧なデザインによって、その場所や事業に固有のかたちへと展開していきます。 だれかの一日が、少し楽しくなるように。 そんな気持ちを込めて、デザインに向き合っています。",
+        "css": {
+          "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen-Sans, Ubuntu, Cantarell, \"Helvetica Neue\", sans-serif",
+          "size": "16.3699px",
+          "lineHeight": "18.4162px"
+        }
+      },
+      {
+        "text": "– WHAT WE DO",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "18.6342px",
+          "lineHeight": "20.9635px"
+        }
+      },
+      {
+        "text": "\n\tBusiness Design",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "15px",
+          "lineHeight": "15px"
+        }
+      },
+      {
+        "text": "\n\tProduct design",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "15px",
+          "lineHeight": "15px"
+        }
+      },
+      {
+        "text": "\n\tInterior",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "15px",
+          "lineHeight": "15px"
+        }
+      },
+      {
+        "text": "\n\tArchitecture",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "15px",
+          "lineHeight": "15px"
+        }
+      }
+    ],
+    "portfolios": [
+      {
+        "layout": "slider",
+        "items": [
+          {
+            "box": {
+              "x": -887.59375,
+              "y": 883.375,
+              "width": 352.5,
+              "height": 282,
+              "top": 883.375,
+              "right": -535.09375,
+              "bottom": 1165.375,
+              "left": -887.59375
+            },
+            "img": {
+              "x": -887.59375,
+              "y": 883.375,
+              "width": 352.5,
+              "height": 282,
+              "top": 883.375,
+              "right": -535.09375,
+              "bottom": 1165.375,
+              "left": -887.59375
+            }
+          },
+          {
+            "box": {
+              "x": -520.09375,
+              "y": 883.375,
+              "width": 352.5,
+              "height": 282,
+              "top": 883.375,
+              "right": -167.59375,
+              "bottom": 1165.375,
+              "left": -520.09375
+            },
+            "img": {
+              "x": -520.09375,
+              "y": 883.375,
+              "width": 352.5,
+              "height": 282,
+              "top": 883.375,
+              "right": -167.59375,
+              "bottom": 1165.375,
+              "left": -520.09375
+            }
+          },
+          {
+            "box": {
+              "x": -152.59375,
+              "y": 883.375,
+              "width": 352.5,
+              "height": 282,
+              "top": 883.375,
+              "right": 199.90625,
+              "bottom": 1165.375,
+              "left": -152.59375
+            },
+            "img": {
+              "x": -152.59375,
+              "y": 883.375,
+              "width": 352.5,
+              "height": 282,
+              "top": 883.375,
+              "right": 199.90625,
+              "bottom": 1165.375,
+              "left": -152.59375
+            }
+          },
+          {
+            "box": {
+              "x": 214.90625,
+              "y": 883.375,
+              "width": 352.5,
+              "height": 282,
+              "top": 883.375,
+              "right": 567.40625,
+              "bottom": 1165.375,
+              "left": 214.90625
+            },
+            "img": {
+              "x": 214.90625,
+              "y": 883.375,
+              "width": 352.5,
+              "height": 282,
+              "top": 883.375,
+              "right": 567.40625,
+              "bottom": 1165.375,
+              "left": 214.90625
+            }
+          },
+          {
+            "box": {
+              "x": 582.40625,
+              "y": 883.375,
+              "width": 352.5,
+              "height": 282,
+              "top": 883.375,
+              "right": 934.90625,
+              "bottom": 1165.375,
+              "left": 582.40625
+            },
+            "img": {
+              "x": 582.40625,
+              "y": 883.375,
+              "width": 352.5,
+              "height": 282,
+              "top": 883.375,
+              "right": 934.90625,
+              "bottom": 1165.375,
+              "left": 582.40625
+            }
+          }
+        ]
+      }
+    ],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 768,
+      "height": 97.1875,
+      "top": 0,
+      "right": 768,
+      "bottom": 97.1875,
+      "left": 0
+    }
+  },
+  "contact-768": {
+    "body": {
+      "font": "\"Open Sauce Sans\"",
+      "size": "23.8829px",
+      "lineHeight": "35.8243px"
+    },
+    "headings": [
+      {
+        "text": "CONTACT",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "18.6342px",
+          "lineHeight": "20.9635px"
+        }
+      },
+      {
+        "text": "空間、プロダクト、ブランディングや文化事業まで、領域を横断しながら、構想段階から伴走します。構想段階でのご相談や、物件検討中の段階からでも対応可能ですので、新築・リノベーション・FFE・ブランド設計など、規模や状況問わずお気軽にご相談ください。以下のフォームよりご連絡ください。project, requests, and other inquiries, please contact us at the following address",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "18.6342px",
+          "lineHeight": "20.9635px"
+        }
+      },
+      {
+        "text": "Ｗe’re design studio.",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "14.9101px",
+          "lineHeight": "16.7738px"
+        }
+      },
+      {
+        "text": "Explore curiously.Think broadly. Make precisely.",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "14.9101px",
+          "lineHeight": "16.7738px"
+        }
+      }
+    ],
+    "portfolios": [],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 768,
+      "height": 97.1875,
+      "top": 0,
+      "right": 768,
+      "bottom": 97.1875,
+      "left": 0
+    }
+  },
+  "projects-390": {
+    "body": {
+      "font": "\"Open Sauce Sans\"",
+      "size": "18.4737px",
+      "lineHeight": "27.7105px"
+    },
+    "headings": [
+      {
+        "text": "PROJECT",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "16.4116px",
+          "lineHeight": "18.4631px"
+        }
+      },
+      {
+        "text": "\n\t\t\n\tToufa shop",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "15px",
+          "lineHeight": "15px"
+        }
+      },
+      {
+        "text": "\n\t\t\n\tMW AI robotics SR",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "15px",
+          "lineHeight": "15px"
+        }
+      },
+      {
+        "text": "\n\t\t\n\ti villa / karuizawa［軽井沢の別荘］",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "15px",
+          "lineHeight": "15px"
+        }
+      },
+      {
+        "text": "\n\t\t\n\t向斜のゲストハウス/syncline",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "15px",
+          "lineHeight": "15px"
+        }
+      },
+      {
+        "text": "\n\t\t\n\t西片の住宅｜リノベーション",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "15px",
+          "lineHeight": "15px"
+        }
+      },
+      {
+        "text": "\n\t\t\n\tBLESS/not a hotel competition",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "15px",
+          "lineHeight": "15px"
+        }
+      },
+      {
+        "text": "\n\t\t\n\tk villa / 八ヶ岳を望む小海町の別荘",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "15px",
+          "lineHeight": "15px"
+        }
+      },
+      {
+        "text": "\n\t\t\n\tu house",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "15px",
+          "lineHeight": "15px"
+        }
+      },
+      {
+        "text": "\n\t\t\n\tI社BCP策定及びオフィスデザイン",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "15px",
+          "lineHeight": "15px"
+        }
+      }
+    ],
+    "portfolios": [
+      {
+        "layout": "justified",
+        "items": [
+          {
+            "box": {
+              "x": 24,
+              "y": 187.96875,
+              "width": 342,
+              "height": 422,
+              "top": 187.96875,
+              "right": 366,
+              "bottom": 609.96875,
+              "left": 24
+            },
+            "img": {
+              "x": 24,
+              "y": 187.96875,
+              "width": 342,
+              "height": 342,
+              "top": 187.96875,
+              "right": 366,
+              "bottom": 529.96875,
+              "left": 24
+            }
+          },
+          {
+            "box": {
+              "x": 24,
+              "y": 641.96875,
+              "width": 342,
+              "height": 336.5,
+              "top": 641.96875,
+              "right": 366,
+              "bottom": 978.46875,
+              "left": 24
+            },
+            "img": {
+              "x": 24,
+              "y": 641.96875,
+              "width": 342,
+              "height": 256.5,
+              "top": 641.96875,
+              "right": 366,
+              "bottom": 898.46875,
+              "left": 24
+            }
+          },
+          {
+            "box": {
+              "x": 24,
+              "y": 1010.46875,
+              "width": 342,
+              "height": 308,
+              "top": 1010.46875,
+              "right": 366,
+              "bottom": 1318.46875,
+              "left": 24
+            },
+            "img": {
+              "x": 24,
+              "y": 1010.46875,
+              "width": 342,
+              "height": 228,
+              "top": 1010.46875,
+              "right": 366,
+              "bottom": 1238.46875,
+              "left": 24
+            }
+          },
+          {
+            "box": {
+              "x": 24,
+              "y": 1350.46875,
+              "width": 342,
+              "height": 422,
+              "top": 1350.46875,
+              "right": 366,
+              "bottom": 1772.46875,
+              "left": 24
+            },
+            "img": {
+              "x": 24,
+              "y": 1350.46875,
+              "width": 342,
+              "height": 342,
+              "top": 1350.46875,
+              "right": 366,
+              "bottom": 1692.46875,
+              "left": 24
+            }
+          },
+          {
+            "box": {
+              "x": 24,
+              "y": 1804.46875,
+              "width": 342,
+              "height": 422,
+              "top": 1804.46875,
+              "right": 366,
+              "bottom": 2226.46875,
+              "left": 24
+            },
+            "img": {
+              "x": 24,
+              "y": 1804.46875,
+              "width": 342,
+              "height": 342,
+              "top": 1804.46875,
+              "right": 366,
+              "bottom": 2146.46875,
+              "left": 24
+            }
+          }
+        ]
+      }
+    ],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 56.328125,
+      "top": 0,
+      "right": 390,
+      "bottom": 56.328125,
+      "left": 0
+    }
+  },
+  "journal-390": {
+    "body": {
+      "font": "\"Open Sauce Sans\"",
+      "size": "18.4737px",
+      "lineHeight": "27.7105px"
+    },
+    "headings": [
+      {
+        "text": "JOURNAL",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "16.4116px",
+          "lineHeight": "18.4631px"
+        }
+      },
+      {
+        "text": "PICK UP",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "13.1297px",
+          "lineHeight": "14.7709px"
+        }
+      },
+      {
+        "text": "お問い合わせ",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "26.2587px",
+          "lineHeight": "29.541px"
+        }
+      }
+    ],
+    "portfolios": [
+      {
+        "layout": "slider",
+        "items": [
+          {
+            "box": {
+              "x": 24,
+              "y": 264.046875,
+              "width": 342,
+              "height": 391.3125,
+              "top": 264.046875,
+              "right": 366,
+              "bottom": 655.359375,
+              "left": 24
+            },
+            "img": {
+              "x": 24,
+              "y": 264.046875,
+              "width": 342,
+              "height": 273.625,
+              "top": 264.046875,
+              "right": 366,
+              "bottom": 537.671875,
+              "left": 24
+            }
+          },
+          {
+            "box": {
+              "x": 381,
+              "y": 264.046875,
+              "width": 342,
+              "height": 391.3125,
+              "top": 264.046875,
+              "right": 723,
+              "bottom": 655.359375,
+              "left": 381
+            },
+            "img": {
+              "x": 381,
+              "y": 264.046875,
+              "width": 342,
+              "height": 273.625,
+              "top": 264.046875,
+              "right": 723,
+              "bottom": 537.671875,
+              "left": 381
+            }
+          }
+        ]
+      },
+      {
+        "layout": "grid",
+        "items": [
+          {
+            "box": {
+              "x": 24,
+              "y": 771.484375,
+              "width": 342,
+              "height": 568.09375,
+              "top": 771.484375,
+              "right": 366,
+              "bottom": 1339.578125,
+              "left": 24
+            },
+            "img": {
+              "x": 24,
+              "y": 771.484375,
+              "width": 342,
+              "height": 456,
+              "top": 771.484375,
+              "right": 366,
+              "bottom": 1227.484375,
+              "left": 24
+            }
+          },
+          {
+            "box": {
+              "x": 24,
+              "y": 1354.578125,
+              "width": 342,
+              "height": 573.6875,
+              "top": 1354.578125,
+              "right": 366,
+              "bottom": 1928.265625,
+              "left": 24
+            },
+            "img": {
+              "x": 24,
+              "y": 1354.578125,
+              "width": 342,
+              "height": 456,
+              "top": 1354.578125,
+              "right": 366,
+              "bottom": 1810.578125,
+              "left": 24
+            }
+          },
+          {
+            "box": {
+              "x": 24,
+              "y": 1943.265625,
+              "width": 342,
+              "height": 573.6875,
+              "top": 1943.265625,
+              "right": 366,
+              "bottom": 2516.953125,
+              "left": 24
+            },
+            "img": {
+              "x": 24,
+              "y": 1943.265625,
+              "width": 342,
+              "height": 456,
+              "top": 1943.265625,
+              "right": 366,
+              "bottom": 2399.265625,
+              "left": 24
+            }
+          },
+          {
+            "box": {
+              "x": 24,
+              "y": 2531.953125,
+              "width": 342,
+              "height": 573.6875,
+              "top": 2531.953125,
+              "right": 366,
+              "bottom": 3105.640625,
+              "left": 24
+            },
+            "img": {
+              "x": 24,
+              "y": 2531.953125,
+              "width": 342,
+              "height": 456,
+              "top": 2531.953125,
+              "right": 366,
+              "bottom": 2987.953125,
+              "left": 24
+            }
+          },
+          {
+            "box": {
+              "x": 24,
+              "y": 3120.640625,
+              "width": 342,
+              "height": 573.6875,
+              "top": 3120.640625,
+              "right": 366,
+              "bottom": 3694.328125,
+              "left": 24
+            },
+            "img": {
+              "x": 24,
+              "y": 3120.640625,
+              "width": 342,
+              "height": 456,
+              "top": 3120.640625,
+              "right": 366,
+              "bottom": 3576.640625,
+              "left": 24
+            }
+          }
+        ]
+      }
+    ],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 56.328125,
+      "top": 0,
+      "right": 390,
+      "bottom": 56.328125,
+      "left": 0
+    }
+  },
+  "about-390": {
+    "body": {
+      "font": "\"Open Sauce Sans\"",
+      "size": "18.4737px",
+      "lineHeight": "27.7105px"
+    },
+    "headings": [
+      {
+        "text": "CONTACT",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "16.4116px",
+          "lineHeight": "18.4631px"
+        }
+      },
+      {
+        "text": "ΛTTRΛCTΛ is a design studio based in Tokyo/Nihonbashi.",
+        "css": {
+          "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen-Sans, Ubuntu, Cantarell, \"Helvetica Neue\", sans-serif",
+          "size": "16.4116px",
+          "lineHeight": "18.4631px"
+        }
+      },
+      {
+        "text": "We approach design with playfulness and a focus on creating things that draw people in. By bringing unexpected perspectives, wit, and warmth into function and beauty, we aim to create things that remain meaningful and loved over time. Our work moves across culture, philosophy, concepts, technology, and established styles, using new interpretations to uncover possibilities and create value. In collaboration with a wide range of clients, we identify the latent potential within each project and develop it through careful design into forms that are specific to the place, the business, and its context.We hope our work can make someone’s day a little more enjoyable. That idea continues to guide the way we approach design.",
+        "css": {
+          "font": "\"Zen Kaku Gothic New\"",
+          "size": "16.4116px",
+          "lineHeight": "18.4631px"
+        }
+      },
+      {
+        "text": "ΛTTRΛCTΛは、東京・日本橋を拠点とするデザインスタジオです。",
+        "css": {
+          "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen-Sans, Ubuntu, Cantarell, \"Helvetica Neue\", sans-serif",
+          "size": "14.3703px",
+          "lineHeight": "16.1666px"
+        }
+      },
+      {
+        "text": "「ΛTTRΛCTΛ」という名前は、「ATTRACT」に、遊び心の頭文字Aを足したものです。重ねて、ロゴのΛは、数学や科学において波長、変数があるなかの固有値を表し、対象が持つ固有の性質を捉え、異なる要素との関係を再構成するデザインの姿勢を示します。機能性や美しさの中に、少し意外な視点やユーモア、温かみを加えることで、長く愛されるものを目指し、文化 / 哲学 / 概念 / 技術 / 特定のスタイルに縛られず、新しい解釈によって可能性を見いだし、価値へとつなげていきます。さまざまなクライアントとの協業では、計画の中にある潜在的な価値を見いだし、丁寧なデザインによって、その場所や事業に固有のかたちへと展開していきます。 だれかの一日が、少し楽しくなるように。 そんな気持ちを込めて、デザインに向き合っています。",
+        "css": {
+          "font": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen-Sans, Ubuntu, Cantarell, \"Helvetica Neue\", sans-serif",
+          "size": "14.3703px",
+          "lineHeight": "16.1666px"
+        }
+      },
+      {
+        "text": "– WHAT WE DO",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "16.4116px",
+          "lineHeight": "18.4631px"
+        }
+      },
+      {
+        "text": "\n\tProduct design",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "15px",
+          "lineHeight": "15px"
+        }
+      },
+      {
+        "text": "\n\tInterior",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "15px",
+          "lineHeight": "15px"
+        }
+      },
+      {
+        "text": "\n\tArchitecture",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "15px",
+          "lineHeight": "15px"
+        }
+      },
+      {
+        "text": "\n\tArchitecture",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "15px",
+          "lineHeight": "15px"
+        }
+      }
+    ],
+    "portfolios": [
+      {
+        "layout": "slider",
+        "items": [
+          {
+            "box": {
+              "x": -688.2385864257812,
+              "y": 1186.359375,
+              "width": 342,
+              "height": 273.59375,
+              "top": 1186.359375,
+              "right": -346.23858642578125,
+              "bottom": 1459.953125,
+              "left": -688.2385864257812
+            },
+            "img": {
+              "x": -688.2385864257812,
+              "y": 1186.359375,
+              "width": 342,
+              "height": 273.59375,
+              "top": 1186.359375,
+              "right": -346.23858642578125,
+              "bottom": 1459.953125,
+              "left": -688.2385864257812
+            }
+          },
+          {
+            "box": {
+              "x": -331.23858642578125,
+              "y": 1186.359375,
+              "width": 342,
+              "height": 273.59375,
+              "top": 1186.359375,
+              "right": 10.76141357421875,
+              "bottom": 1459.953125,
+              "left": -331.23858642578125
+            },
+            "img": {
+              "x": -331.23858642578125,
+              "y": 1186.359375,
+              "width": 342,
+              "height": 273.59375,
+              "top": 1186.359375,
+              "right": 10.76141357421875,
+              "bottom": 1459.953125,
+              "left": -331.23858642578125
+            }
+          },
+          {
+            "box": {
+              "x": 25.76141357421875,
+              "y": 1186.359375,
+              "width": 342,
+              "height": 273.59375,
+              "top": 1186.359375,
+              "right": 367.76141357421875,
+              "bottom": 1459.953125,
+              "left": 25.76141357421875
+            },
+            "img": {
+              "x": 25.76141357421875,
+              "y": 1186.359375,
+              "width": 342,
+              "height": 273.59375,
+              "top": 1186.359375,
+              "right": 367.76141357421875,
+              "bottom": 1459.953125,
+              "left": 25.76141357421875
+            }
+          },
+          {
+            "box": {
+              "x": 382.76141357421875,
+              "y": 1186.359375,
+              "width": 342,
+              "height": 273.59375,
+              "top": 1186.359375,
+              "right": 724.7614135742188,
+              "bottom": 1459.953125,
+              "left": 382.76141357421875
+            },
+            "img": {
+              "x": 382.76141357421875,
+              "y": 1186.359375,
+              "width": 342,
+              "height": 273.59375,
+              "top": 1186.359375,
+              "right": 724.7614135742188,
+              "bottom": 1459.953125,
+              "left": 382.76141357421875
+            }
+          },
+          {
+            "box": {
+              "x": 739.7614135742188,
+              "y": 1186.359375,
+              "width": 342.00006103515625,
+              "height": 273.59375,
+              "top": 1186.359375,
+              "right": 1081.761474609375,
+              "bottom": 1459.953125,
+              "left": 739.7614135742188
+            },
+            "img": {
+              "x": 739.7614135742188,
+              "y": 1186.359375,
+              "width": 342.00006103515625,
+              "height": 273.59375,
+              "top": 1186.359375,
+              "right": 1081.761474609375,
+              "bottom": 1459.953125,
+              "left": 739.7614135742188
+            }
+          }
+        ]
+      }
+    ],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 56.328125,
+      "top": 0,
+      "right": 390,
+      "bottom": 56.328125,
+      "left": 0
+    }
+  },
+  "contact-390": {
+    "body": {
+      "font": "\"Open Sauce Sans\"",
+      "size": "18.4737px",
+      "lineHeight": "27.7105px"
+    },
+    "headings": [
+      {
+        "text": "CONTACT",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "16.4116px",
+          "lineHeight": "18.4631px"
+        }
+      },
+      {
+        "text": "空間、プロダクト、ブランディングや文化事業まで、領域を横断しながら、構想段階から伴走します。構想段階でのご相談や、物件検討中の段階からでも対応可能ですので、新築・リノベーション・FFE・ブランド設計など、規模や状況問わずお気軽にご相談ください。以下のフォームよりご連絡ください。project, requests, and other inquiries, please contact us at the following address",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "16.4116px",
+          "lineHeight": "18.4631px"
+        }
+      },
+      {
+        "text": "Ｗe’re design studio.",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "13.1297px",
+          "lineHeight": "14.7709px"
+        }
+      },
+      {
+        "text": "Explore curiously.Think broadly. Make precisely.",
+        "css": {
+          "font": "\"Open Sauce Sans\"",
+          "size": "13.1297px",
+          "lineHeight": "14.7709px"
+        }
+      }
+    ],
+    "portfolios": [],
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 56.328125,
+      "top": 0,
+      "right": 390,
+      "bottom": 56.328125,
+      "left": 0
+    }
+  }
+}

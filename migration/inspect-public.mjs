@@ -1,0 +1,49 @@
+// Import public HTML only. Never point this tool at authenticated/admin content or WXR exports.
+import {parse} from 'node-html-parser';
+import {mkdir,readFile,writeFile} from 'node:fs/promises';
+import {createHash} from 'node:crypto';
+import {execFile} from 'node:child_process';
+import {promisify} from 'node:util';
+const run=promisify(execFile), origin='https://attracta.co.jp';
+await mkdir('.cache/public',{recursive:true});await mkdir('public/assets',{recursive:true});
+const hash=s=>createHash('sha256').update(s).digest('hex').slice(0,16);
+async function fetchPublic(url){const file='.cache/public/'+hash(url);try{return await readFile(file)}catch{}const {stdout}=await run('curl',['--fail','-L','--retry','2','--max-time','60','-sS',url],{maxBuffer:50*1024*1024,encoding:'buffer'});await writeFile(file,stdout);return stdout;}
+const assets=new Map(),manifest=[],unavailable=[];
+await writeFile('public/assets/unavailable.svg','<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600"><rect width="100%" height="100%" fill="#eee"/><text x="30" y="300" font-size="24">Image unavailable in public source</text></svg>');
+async function asset(url){url=new URL(url,origin).href;if(!url.startsWith(origin+'/'))throw Error('Unexpected asset origin '+url);if(assets.has(url))return assets.get(url);let task=(async()=>{const ext=new URL(url).pathname.match(/\.[a-zA-Z0-9]+$/)?.[0]||'.bin';const local='/assets/'+hash(url)+ext;let data;try{data=await fetchPublic(url)}catch(e){if(!String(e.stderr).includes('404'))throw e;unavailable.push(url);console.log('Missing source asset',url);return '/assets/unavailable.svg'}await writeFile('public'+local,data);manifest.push({source:url,local,bytes:data.length});return local})();assets.set(url,task);return task;}
+async function cssLocal(css,base){for(const m of [...css.matchAll(/url\(\s*['"]?([^)'"\s]+)['"]?\s*\)/g)]){if(/^(data:|#|\/assets\/)/.test(m[1]))continue;const url=new URL(m[1],base);if(url.origin!==origin)throw Error('External CSS asset requires review: '+url.href);css=css.replaceAll(m[1],await asset(url.href));}return css;}
+const inventory={};for(let type of ['page','projects','journal','category'])inventory[type]=[...(await fetchPublic(`${origin}/${type}-sitemap.xml`)).toString().matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>m[1]);
+const wp={};for(let type of ['projects','journal','categories','portfolio_category'])wp[type]=JSON.parse((await fetchPublic(`${origin}/wp-json/wp/v2/${type}?per_page=100&_fields=id,slug,date,modified,link,title,categories,portfolio_category,featured_media,name,count`)).toString());
+await writeFile('migration/public-inventory.json',JSON.stringify(inventory,null,2));await writeFile('migration/public-metadata.json',JSON.stringify(wp,null,2));
+const paths=[...new Set(['/', '/projects/','/journal/','/about/','/contact/',...Object.values(inventory).flat().map(u=>new URL(u).pathname),...wp.journal.map(x=>new URL(x.link).pathname),'/portfolio-category/news/','/portfolio-category/reports/','/portfolio-category/insights/',...['ai','インテリアデザイン','デザイン','ブランディング'].map(t=>'/tag/'+encodeURIComponent(t)+'/')])];
+const records=[];let sharedHeader,sharedFooter;
+for(const path of paths){
+ console.log('Import',decodeURI(path));const raw=(await fetchPublic(origin+path)).toString(),doc=parse(raw),root=doc.querySelector('.wp-site-blocks');if(!root)throw Error('Missing content '+path);
+ const attr=(q,k)=>doc.querySelector(q)?.getAttribute(k)||'';
+ const title=doc.querySelector('title')?.text||'',description=attr('meta[name=description]','content'),canonical=attr('link[rel=canonical]','href')||origin+path;
+ const styles=[];
+ for(const e of doc.querySelectorAll('link[rel=stylesheet],style')){
+  if(e.tagName==='STYLE'){styles.push(e.rawText);continue}const href=e.getAttribute('href');if(!href?.startsWith(origin))continue;styles.push(await cssLocal((await fetchPublic(href)).toString(),href));
+ }
+ // Responsive Block Control injects its CSS with JS. Extract the public configuration as JSON, never execute source JS.
+ const responsive=raw.match(/(?:var\s+)?responsiveBlockControlOptions\s*=\s*(\{[^\n]*\});/);
+ if(responsive)styles.push(JSON.parse(responsive[1]).customCss);
+ root.querySelectorAll('script,iframe,object,embed,noscript').forEach(e=>e.remove());
+ for(const f of root.querySelectorAll('form')){['action','method','data-formid'].forEach(k=>f.removeAttribute(k));f.setAttribute('data-preview-form','');f.querySelectorAll('input[type=hidden],.wpforms-field-hp,.wpforms-field-hp-container,.wpforms-error-noscript').forEach(e=>e.remove());f.querySelectorAll('button[type=submit],input[type=submit]').forEach(e=>e.setAttribute('disabled','disabled'));f.insertAdjacentHTML('afterbegin','<p role="status" class="preview-form-notice">プレビュー版のため、このフォームから送信できません。</p>');}
+ for(const e of root.querySelectorAll('*'))for(const k of Object.keys(e.attributes))if(/^on/i.test(k)||k.startsWith('data-wp-')||/nonce|token/i.test(k))e.removeAttribute(k);
+ for(const img of root.querySelectorAll('img')){let src=img.getAttribute('data-src')||img.getAttribute('src'),set=img.getAttribute('data-srcset')||img.getAttribute('srcset')||'';const candidates=set.split(',').map(s=>s.trim().split(/\s+/)).filter(a=>a[0]?.startsWith(origin)&&parseInt(a[1])<=1920).sort((a,b)=>parseInt(b[1])-parseInt(a[1]));if(candidates.length)src=candidates[0][0];if(src)img.setAttribute('src',src);for(const k of ['srcset','sizes','data-src','data-srcset','data-sizes'])img.removeAttribute(k);img.classList.remove('vp-lazyload');}
+ await Promise.all(root.querySelectorAll('img[src],source[src],video[src],video[poster]').map(async e=>{const k=e.tagName==='VIDEO'&&e.hasAttribute('poster')?'poster':'src',url=e.getAttribute(k);if(url?.startsWith(origin))e.setAttribute(k,await asset(url));}));
+ for(const e of root.querySelectorAll('[style]'))e.setAttribute('style',await cssLocal(e.getAttribute('style'),origin));
+ for(const a of root.querySelectorAll('a[href]')){let href=a.getAttribute('href');if(href.startsWith(origin)){href=href.slice(origin.length)||'/';a.setAttribute('href',href);if(!/\.(webp|png|jpe?g|pdf)(?:\?|$)/i.test(href))a.removeAttribute('target');}if(/^javascript:/i.test(href))a.removeAttribute('href');if(href.startsWith('/wp-content/uploads/')){const local=await asset(origin+href);a.setAttribute('href',local==='/assets/unavailable.svg'?(a.querySelector('img')?.getAttribute('src')||local):local);}}
+ for(const a of root.querySelectorAll('a[href]')){const href=a.getAttribute('href');if(/^\/(?:tag|category|portfolio-category)\/[^?#]+\/$/.test(href)){const next=new URL(href,origin).pathname;if(!paths.some(p=>decodeURI(p)===decodeURI(next))){if(paths.length>=120)throw Error('Taxonomy crawl limit reached; review inventory');paths.push(next);}}}
+ const archiveItems=root.querySelectorAll('.vp-portfolio__item').map(e=>({title:e.querySelector('[class*=meta-title]')?.text.trim()||'',url:e.querySelector('[class*=meta-title] a')?.getAttribute('href'),categories:e.querySelectorAll('.vp-portfolio__item-meta-category a').map(a=>a.text.trim()),cover:e.querySelector('img')?.getAttribute('src')}));
+ if(path==='/projects/'){sharedHeader=root.querySelector('header')?.outerHTML;sharedFooter=root.querySelector('footer')?.outerHTML;}
+ root.querySelectorAll('header').forEach(e=>e.replaceWith('<attracta-header></attracta-header>'));root.querySelectorAll('footer').forEach(e=>e.replaceWith('<attracta-footer></attracta-footer>'));
+ const svg=doc.querySelectorAll('body > svg').map(e=>e.outerHTML).join(''),stylesheets=[];for(const style of styles){const css=await cssLocal(style,origin),file='/assets/style-'+hash(css)+'.css';await writeFile('public'+file,css);stylesheets.push(file);}
+ const kind=path.startsWith('/projects/')&&path!='/projects/'?'projects':path.startsWith('/journal/')&&path!='/journal/'?'journal':'pages';let ogImage=attr('meta[property="og:image"]','content');if(ogImage.startsWith(origin))ogImage=await asset(ogImage);
+ const data={path:decodeURI(path),sourceUrl:origin+path,title,description,canonical,sourceRobots:attr('meta[name=robots]','content'),ogImage,status:'published',order:records.length,featured:false,categories:[],seo:{title,description},bodyClass:doc.querySelector('body')?.getAttribute('class')||'',stylesheets,legacyHtml:root.innerHTML+svg,media:root.querySelectorAll('img').map(e=>({src:e.getAttribute('src'),alt:e.getAttribute('alt')||'',width:Number(e.getAttribute('width'))||null,height:Number(e.getAttribute('height'))||null})),archiveItems};records.push({kind,id:hash(path),data});
+}
+for(const kind of ['projects','journal']){const archive=records.find(r=>r.data.path===`/${kind}/`),unique=[...new Map(archive.data.archiveItems.filter(i=>i.url).map(i=>[decodeURI(i.url),i])).values()];for(const r of records.filter(r=>r.kind===kind)){const meta=wp[kind].find(m=>decodeURI(new URL(m.link).pathname)===r.data.path);r.data.wordpressId=meta?.id;r.data.date=meta?.date;r.data.modified=meta?.modified;r.data.categories=meta?[...meta.categories.map(id=>wp.categories.find(c=>c.id===id)?.slug),...meta.portfolio_category.map(id=>wp.portfolio_category.find(c=>c.id===id)?.slug)].filter(Boolean):[];r.data.order=unique.findIndex(i=>decodeURI(i.url)===r.data.path);r.data.featured=kind==='journal'&&archive.data.archiveItems.slice(0,2).some(i=>i.url&&decodeURI(i.url)===r.data.path);}}
+for(const r of records)await writeFile(`src/content/${r.kind}/${r.id}.json`,JSON.stringify(r.data,null,2));
+await writeFile('src/components/shared.json',JSON.stringify({header:sharedHeader,footer:sharedFooter,favicon:await asset(origin+'/wp-content/uploads/2024/06/cropped-icon-04-32x32.png')},null,2));
+await writeFile('migration/asset-manifest.json',JSON.stringify(manifest,null,2));await writeFile('migration/unavailable-assets.json',JSON.stringify(unavailable,null,2));console.log('Imported',records.length,'pages;',manifest.length,'assets');

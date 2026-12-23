@@ -1,0 +1,10 @@
+
+.vp-id-Z1PI2ek .vp-portfolio__items {
+  --vp-items__gap: 15px;
+}
+.vp-id-Z1PI2ek .vp-portfolio__items-style-fade {
+  --vp-items-style-fade--overlay__background: #ffffff52;
+  --vp-items-style-fade--overlay__color: #000000;
+}
+
+/*# sourceURL=vp-dynamic-styles-Z1PI2ek-inline-css */

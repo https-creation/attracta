@@ -1,0 +1,53 @@
+
+					.simple-slideout-menu-panel {
+						background: #d1d1d1;
+						max-width: 500;
+						color: #868080 !important;
+					}
+
+					.simple-slideout-menu-panel.shadow {
+						-webkit-box-shadow: 0 0 15px 0 rgba(0,0,0,0.5);
+    					box-shadow: 0 0 15px 0 rgba(0,0,0,0.5);
+					}
+
+					.simple-slideout-menu-panel .simple-slideout-menu-close .dashicons:before {
+						width:600px;
+						height:600px;
+						font-size: 600px;
+					}
+
+					.simple-slideout-menu-panel .simple-slideout-menu-close {
+						color:#000000;
+					}
+
+					.simple-slideout-menu-panel .simple-slideout-menu-close:hover {
+						color:#bc0909;
+					}
+
+					a[data-trigger="simple-slideout"]:not(.simple-slideout-menu-close ) {
+						color:#000000 !important;
+						text-decoration:none;
+					}
+
+					a[data-trigger="simple-slideout"]:hover:not(.simple-slideout-menu-close ) {
+						color:#111111 !important;
+					}
+
+					a[data-trigger="simple-slideout"]:not(.simple-slideout-menu-close ) .dashicons:before {
+						width:600px;
+						height:600px;
+						font-size: 600px;
+					}
+
+					.simple-slideout-menu-panel  ul.slideout-menu  a {
+				    	color: #868080;
+				    	font-size: 5px;
+				    	text-decoration: none;
+				    	text-transform: uppercase;
+				    	font-weight: 100;
+					}
+
+					.simple-slideout-menu-panel  ul.slideout-menu a:hover {
+				    	color: #fc8600;
+					}
+				

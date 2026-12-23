@@ -45,4 +45,4 @@ Preserve the current public site at https://attracta.co.jp/ (not the temporary o
 - Only after explicit approval: cut over web DNS, then verify site and mail, and decommission old hosting after independent backups and verification.
 
 ## Status
-Preparation branch only. No site rebuild, deployment, DNS or mail change has been performed. Current WordPress design and internal configuration are not yet captured. Main is deliberately unchanged.
+Phase 1 public-site analysis and Phase 2 Astro preview are implemented on `migration/astro-static`. See [PHASE1.md](PHASE1.md) for evidence, differences and open questions, and the [root README](../README.md) for startup, editing limitations and preview deployment. CMS/no-code editing, private drafts, production cutover and tested contact delivery remain later phases. The live WordPress site, main emergency site, DNS and email are unchanged.

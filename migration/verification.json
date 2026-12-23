@@ -1,0 +1,23 @@
+{
+  "pages": 57,
+  "projects": 19,
+  "journal": 14,
+  "viewports": [
+    {
+      "width": 1440,
+      "result": "passed"
+    },
+    {
+      "width": 768,
+      "result": "passed"
+    },
+    {
+      "width": 390,
+      "result": "passed"
+    }
+  ],
+  "checks": [
+    "All generated content routes: noindex, canonical, safe scripts, local assets, internal links",
+    "Filters/history, mobile menu/Escape, disabled contact submission, hero navigation, image dialog/Escape, 404"
+  ]
+}
